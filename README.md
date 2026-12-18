@@ -1,6 +1,31 @@
-# BusinessNewsroom V1
+<div align="center">
 
-> Automated business and economic news intelligence for Telegram, powered by GitHub Actions, RSS/Google News discovery, and Cerebras. Exa is optional and used only as a paid discovery fallback.
+<img src=".github/assets/logo.jpg" alt="Business Newsroom logo" width="112" height="112" />
+
+# Business Newsroom
+
+**Automated business and economic news intelligence for Telegram.**
+
+Six high-value stories per run — 3 Bangladesh, 3 international — discovered, filtered, ranked, verified and published automatically.
+
+[![Live](https://img.shields.io/badge/Live-@BusinessNewsroom-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://t.me/BusinessNewsroom)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Business Newsroom](https://t.me/BusinessNewsroom)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Business Newsroom desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Business Newsroom phone screenshot" width="300" /> |
+
+</div>
 
 BusinessNewsroom V1 discovers, filters, ranks, verifies, and publishes **six high-value business/economic stories per run**:
 
@@ -8,6 +33,39 @@ BusinessNewsroom V1 discovers, filters, ranks, verifies, and publishes **six hig
 - **3 International**
 
 The system is designed for frequent automated publishing while keeping editorial selection strict and source control explicit.
+
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh business newsroom stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
 
 ---
 
@@ -588,3 +646,23 @@ BusinessNewsroom V1 is built around a simple principle:
 > **Control the source universe, judge the actual news, use fallback only when necessary, and preserve the publication experience.**
 
 The system should behave like an automated newsroom rather than a generic news feed.
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
