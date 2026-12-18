@@ -25,6 +25,7 @@ Six high-value stories per run — 3 Bangladesh, 3 international — discovered,
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Business Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 BusinessNewsroom V1 discovers, filters, ranks, verifies, and publishes **six high-value business/economic stories per run**:
@@ -37,14 +38,13 @@ The system is designed for frequent automated publishing while keeping editorial
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh business newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh business newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
@@ -111,23 +111,21 @@ The primary source universe contains **10 trusted publications**.
 
 ### Bangladesh
 
-| Source | Domain |
-|---|---|
-| The Business Standard | `tbsnews.net` |
-| The Financial Express | `thefinancialexpress.com.bd` |
-| The Daily Star | `thedailystar.net` |
-| Dhaka Tribune | `dhakatribune.com` |
-| New Age | `newagebd.net` |
+- **The Business Standard** — `tbsnews.net`
+- **The Financial Express** — `thefinancialexpress.com.bd`
+- **The Daily Star** — `thedailystar.net`
+- **Dhaka Tribune** — `dhakatribune.com`
+- **New Age** — `newagebd.net`
+
 
 ### International
 
-| Source | Domain |
-|---|---|
-| Reuters | `reuters.com` |
-| Bloomberg | `bloomberg.com` |
-| Financial Times | `ft.com` |
-| Visual Capitalist | `visualcapitalist.com` |
-| The Economist | `economist.com` |
+- **Reuters** — `reuters.com`
+- **Bloomberg** — `bloomberg.com`
+- **Financial Times** — `ft.com`
+- **Visual Capitalist** — `visualcapitalist.com`
+- **The Economist** — `economist.com`
+
 
 These sources form the normal discovery universe.
 
@@ -654,12 +652,11 @@ The system should behave like an automated newsroom rather than a generic news f
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
