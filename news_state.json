@@ -1,40 +1,40 @@
 {
   "feeds": {
     "https://www.tbsnews.net/top-news/rss.xml": {
-      "etag": "\"1798902604-1\"",
-      "last_modified": "Sat, 02 Jan 2027 15:10:04 GMT",
-      "last_checked": "2027-01-02T21:14:30.558764+06:00",
+      "etag": "\"1798921684-1\"",
+      "last_modified": "Sat, 02 Jan 2027 20:28:04 GMT",
+      "last_checked": "2027-01-03T02:37:43.524428+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://thefinancialexpress.com.bd/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-02T21:14:32.033692+06:00",
-      "fail_count": 121,
+      "last_checked": "2027-01-03T02:37:46.639307+06:00",
+      "fail_count": 122,
       "alerted": true
     },
     "https://www.thedailystar.net/frontpage/rss.xml": {
-      "etag": "W/\"1798902571\"",
-      "last_modified": "Sat, 02 Jan 2027 15:09:31 GMT",
-      "last_checked": "2027-01-02T21:14:31.405369+06:00",
+      "etag": "W/\"1798920195\"",
+      "last_modified": "Sat, 02 Jan 2027 20:03:15 GMT",
+      "last_checked": "2027-01-03T02:37:45.548967+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.dhakatribune.com/feed": {
-      "last_checked": "2027-01-02T21:14:31.761442+06:00",
-      "fail_count": 350,
+      "last_checked": "2027-01-03T02:37:46.008880+06:00",
+      "fail_count": 351,
       "alerted": true
     },
     "https://www.newagebd.net/rss": {
-      "last_checked": "2027-01-02T21:14:32.110888+06:00",
-      "fail_count": 350,
+      "last_checked": "2027-01-03T02:37:46.737424+06:00",
+      "fail_count": 351,
       "alerted": true
     },
     "https://www.ft.com/rss/home": {
-      "etag": "W/\"2162-c7RbrdPejgJtqxI5tNrsQjDVsdE\"",
+      "etag": "W/\"2413-IWTzFku/Ofx2y/KmJuAA4zEDnVs\"",
       "last_modified": null,
-      "last_checked": "2027-01-02T21:14:33.262328+06:00",
+      "last_checked": "2027-01-03T02:37:47.591004+06:00",
       "fail_count": 0,
       "alerted": false
     },
@@ -47,57 +47,25 @@
     },
     "https://bdnews24.com/?widgetName=rssfeed&widgetId=1150&getXmlFeed=true": {
       "etag": null,
-      "last_modified": "Sat, 02 Jan 2027 15:10:39 GMT",
-      "last_checked": "2027-01-02T21:14:31.554661+06:00",
+      "last_modified": "Sat, 02 Jan 2027 20:37:45 GMT",
+      "last_checked": "2027-01-03T02:37:45.811295+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.cnbc.com/id/100003114/device/rss/rss.html": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-02T21:14:32.170797+06:00",
+      "last_checked": "2027-01-03T02:37:46.950511+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://feeds.content.dowjones.io/public/rss/mw_topstories.xml": {
-      "last_checked": "2027-01-02T21:14:32.312360+06:00",
-      "fail_count": 349,
+      "last_checked": "2027-01-03T02:37:47.049744+06:00",
+      "fail_count": 350,
       "alerted": true
     }
   },
   "queue": {
-    "cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html": {
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "canonical": "cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "published_dt": "2026-12-28T13:49:31+06:00",
-      "published_date": "2026-12-28T13:49:31+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T13:54:56.819016+06:00",
-      "last_seen": "2026-12-29T22:27:39.257124+06:00"
-    },
-    "cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": {
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "canonical": "cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "published_dt": "2026-12-28T10:04:59+06:00",
-      "published_date": "2026-12-28T10:04:59+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T13:54:56.819228+06:00",
-      "last_seen": "2026-12-29T22:27:39.256933+06:00"
-    },
     "cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html": {
       "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
       "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
@@ -129,54 +97,6 @@
       "status": "pending",
       "first_seen": "2026-12-29T00:50:44.938630+06:00",
       "last_seen": "2026-12-30T13:46:27.558778+06:00"
-    },
-    "cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html": {
-      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-      "canonical": "cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-      "published_dt": "2026-12-28T22:59:21+06:00",
-      "published_date": "2026-12-28T22:59:21+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "Nvidia could be the surprise 'contrarian' pick of 2027",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:50:44.938916+06:00",
-      "last_seen": "2026-12-29T22:27:39.256450+06:00"
-    },
-    "cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html": {
-      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "canonical": "cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "published_dt": "2026-12-28T23:31:11+06:00",
-      "published_date": "2026-12-28T23:31:11+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:50:44.939050+06:00",
-      "last_seen": "2026-12-29T22:27:39.257006+06:00"
-    },
-    "ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17": {
-      "title": "Trump’s Cuban strikes draw outrage from US lawmakers",
-      "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-      "canonical": "ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17",
-      "published_dt": "2026-12-28T23:49:54+06:00",
-      "published_date": "2026-12-28T23:49:54+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "US president’s latest foreign military action condemned in Washington and global capitals",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb0d6764d-0cbc-4dfd-beba-b565ab653eee.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:50:45.603938+06:00",
-      "last_seen": "2026-12-29T22:27:39.720261+06:00"
     },
     "cnbc.com/2026/12/29/us-trump-iran-war-oil.html": {
       "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
@@ -226,22 +146,6 @@
       "first_seen": "2026-12-29T13:59:58.851537+06:00",
       "last_seen": "2026-12-30T04:38:45.976655+06:00"
     },
-    "cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html": {
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "canonical": "cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "published_dt": "2026-12-29T04:02:35+06:00",
-      "published_date": "2026-12-29T04:02:35+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T13:59:58.851888+06:00",
-      "last_seen": "2026-12-29T22:27:39.256557+06:00"
-    },
     "cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html": {
       "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
       "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
@@ -274,38 +178,6 @@
       "first_seen": "2026-12-29T13:59:59.505026+06:00",
       "last_seen": "2026-12-30T04:38:46.973041+06:00"
     },
-    "ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c": {
-      "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
-      "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
-      "canonical": "ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c",
-      "published_dt": "2026-12-29T11:00:12+06:00",
-      "published_date": "2026-12-29T11:00:12+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "The Rock’s British status is a visceral issue for many on the Spanish right",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4ac3dd0d-a982-4f91-b76e-f55f86d4bc65.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T13:59:59.505739+06:00",
-      "last_seen": "2026-12-29T22:27:39.720607+06:00"
-    },
-    "ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d": {
-      "title": "The ‘Netanyahu Intifada’",
-      "url": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
-      "canonical": "ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
-      "published_dt": "2026-12-29T11:00:21+06:00",
-      "published_date": "2026-12-29T11:00:21+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc1c46d78-eedb-4641-ab95-43ab0e7b717d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T13:59:59.505856+06:00",
-      "last_seen": "2026-12-29T22:27:39.720737+06:00"
-    },
     "ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2": {
       "title": "10 ‘grey swans’ for markets in 2027 - Financial Times",
       "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6",
@@ -337,23 +209,6 @@
       "status": "pending",
       "first_seen": "2026-12-29T22:27:37.522367+06:00",
       "last_seen": "2026-12-30T04:38:43.442274+06:00"
-    },
-    "tbsnews.net/bangladesh/railway-hold-stakeholder-meetings-every-six-months-improve-services-1646576": {
-      "title": "Railway to hold stakeholder meetings every six months to improve services",
-      "url": "https://www.tbsnews.net/bangladesh/railway-hold-stakeholder-meetings-every-six-months-improve-services-1646576",
-      "canonical": "tbsnews.net/bangladesh/railway-hold-stakeholder-meetings-every-six-months-improve-services-1646576",
-      "published_dt": "2026-12-29T21:45:00+06:00",
-      "published_date": "2026-12-29T21:45:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "Passengers flag ticket black-marketing and poor cleanliness, while employees cite manpower and infrastructure shortages.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/956537065_953464567762213_2319578138748768093_n.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-29T22:27:37.522468+06:00",
-      "last_seen": "2026-12-29T22:27:37.522471+06:00",
-      "posted_at": "2026-12-29T22:32:07.822538+06:00"
     },
     "tbsnews.net/economy/stocks/stocks-rally-renewed-investor-confidence-turnover-jumps-23-tk1087cr-1646566": {
       "title": "Stocks rally on renewed investor confidence, turnover jumps 23% to Tk1,087cr",
@@ -499,169 +354,6 @@
       "first_seen": "2026-12-29T22:27:37.523044+06:00",
       "last_seen": "2026-12-30T04:38:43.442775+06:00"
     },
-    "tbsnews.net/economy/chattogram-chamber-urged-boost-smes-develop-regional-logistics-hub-1646486": {
-      "title": "Chattogram Chamber urged to boost SMEs, develop regional logistics hub",
-      "url": "https://www.tbsnews.net/economy/chattogram-chamber-urged-boost-smes-develop-regional-logistics-hub-1646486",
-      "canonical": "tbsnews.net/economy/chattogram-chamber-urged-boost-smes-develop-regional-logistics-hub-1646486",
-      "published_dt": "2026-12-29T20:10:00+06:00",
-      "published_date": "2026-12-29T20:10:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "State minister calls for training and SME fairs, while business leaders seek policy and infrastructure support to revive the port city's commercial potential.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/sme_fair.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-29T22:27:37.523106+06:00",
-      "last_seen": "2026-12-29T22:27:37.523107+06:00",
-      "posted_at": "2026-12-29T22:32:13.189595+06:00"
-    },
-    "tbsnews.net/bangladesh/jashore-sp-withdrawn-kotwali-oc-attached-khulna-range-office-1646476": {
-      "title": "Jashore SP withdrawn, Kotwali OC attached to Khulna Range office",
-      "url": "https://www.tbsnews.net/bangladesh/jashore-sp-withdrawn-kotwali-oc-attached-khulna-range-office-1646476",
-      "canonical": "tbsnews.net/bangladesh/jashore-sp-withdrawn-kotwali-oc-attached-khulna-range-office-1646476",
-      "published_dt": "2026-12-29T19:20:00+06:00",
-      "published_date": "2026-12-29T19:20:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "The moves came two days after a DB officer was killed in violence involving activities-banned Awami League activists, following which army personnel were deployed across the district.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/jashore_sp_oc.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523162+06:00",
-      "last_seen": "2026-12-29T22:27:37.523164+06:00"
-    },
-    "tbsnews.net/thoughts/cuba-under-fire-trump-reviving-monroe-doctrine-1646446": {
-      "title": "Cuba under fire: Is Trump reviving the Monroe Doctrine?",
-      "url": "https://www.tbsnews.net/thoughts/cuba-under-fire-trump-reviving-monroe-doctrine-1646446",
-      "canonical": "tbsnews.net/thoughts/cuba-under-fire-trump-reviving-monroe-doctrine-1646446",
-      "published_dt": "2026-12-29T19:15:00+06:00",
-      "published_date": "2026-12-29T19:15:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "The assault on Havana raises questions about regime change, international law and US interventionism",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/cuba_under_us_attack.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523218+06:00",
-      "last_seen": "2026-12-29T22:27:37.523219+06:00"
-    },
-    "tbsnews.net/worldbiz/usa/cuban-drones-cited-trump-justify-air-strikes-reportedly-resemble-ps50-amazon-products": {
-      "title": "Cuban drones cited by Trump to justify air strikes reportedly resemble £50 Amazon products",
-      "url": "https://www.tbsnews.net/worldbiz/usa/cuban-drones-cited-trump-justify-air-strikes-reportedly-resemble-ps50-amazon-products",
-      "canonical": "tbsnews.net/worldbiz/usa/cuban-drones-cited-trump-justify-air-strikes-reportedly-resemble-ps50-amazon-products",
-      "published_dt": "2026-12-29T19:10:00+06:00",
-      "published_date": "2026-12-29T19:10:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "Trump described Cuba's alleged arsenal as “unbelievably sophisticated” and said the weapons were within “striking distance of American soil” as he defended the attacks.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/air_strike.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523276+06:00",
-      "last_seen": "2026-12-29T22:27:37.523277+06:00"
-    },
-    "tbsnews.net/foreign-policy/bangladesh-expresses-deep-concern-over-us-strikes-cuba-urges-restraint-and-dialogue": {
-      "title": "Bangladesh expresses deep concern over US strikes on Cuba, urges restraint and dialogue",
-      "url": "https://www.tbsnews.net/foreign-policy/bangladesh-expresses-deep-concern-over-us-strikes-cuba-urges-restraint-and-dialogue",
-      "canonical": "tbsnews.net/foreign-policy/bangladesh-expresses-deep-concern-over-us-strikes-cuba-urges-restraint-and-dialogue",
-      "published_dt": "2026-12-29T19:10:00+06:00",
-      "published_date": "2026-12-29T19:10:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "In a statement today (29 December), Bangladesh stressed the importance of upholding international law and the United Nations Charter amid rising tensions between Washington and Havana.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/screenshot_2026-12-29_191104.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523335+06:00",
-      "last_seen": "2026-12-29T22:27:37.523336+06:00"
-    },
-    "tbsnews.net/thoughts/why-climate-migration-economic-challenge-bangladesh-1646431": {
-      "title": "Why climate migration is an economic challenge for Bangladesh",
-      "url": "https://www.tbsnews.net/thoughts/why-climate-migration-economic-challenge-bangladesh-1646431",
-      "canonical": "tbsnews.net/thoughts/why-climate-migration-economic-challenge-bangladesh-1646431",
-      "published_dt": "2026-12-29T19:05:00+06:00",
-      "published_date": "2026-12-29T19:05:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "When floods, river erosion and rising salinity undermine rural livelihoods, many Bangladeshis turn to a handful of cities for work. Bangladesh needs a policy for internal migration and a stronger case for grant-based adaptation finance at global climate talks",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/edible_water_crisis_0.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523389+06:00",
-      "last_seen": "2026-12-29T22:27:37.523391+06:00"
-    },
-    "tbsnews.net/worldbiz/africa/african-union-voices-deep-concern-over-us-military-strikes-against-cuba-1646421": {
-      "title": "African Union voices deep concern over US military strikes against Cuba",
-      "url": "https://www.tbsnews.net/worldbiz/africa/african-union-voices-deep-concern-over-us-military-strikes-against-cuba-1646421",
-      "canonical": "tbsnews.net/worldbiz/africa/african-union-voices-deep-concern-over-us-military-strikes-against-cuba-1646421",
-      "published_dt": "2026-12-29T19:00:00+06:00",
-      "published_date": "2026-12-29T19:00:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "Recalling the historic bonds of fraternity and solidarity between Africa and Cuba, as well as the remarkable contribution of the Cuban people to Africa's liberation struggles and development,",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/african_union.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523448+06:00",
-      "last_seen": "2026-12-29T22:27:37.523449+06:00"
-    },
-    "tbsnews.net/economy/banking/banks-low-npl-strong-capital-can-buy-tk15cr-cars-chairmen-mds-1646411": {
-      "title": "Banks with low NPL, strong capital can buy Tk1.5cr cars for chairmen, MDs",
-      "url": "https://www.tbsnews.net/economy/banking/banks-low-npl-strong-capital-can-buy-tk15cr-cars-chairmen-mds-1646411",
-      "canonical": "tbsnews.net/economy/banking/banks-low-npl-strong-capital-can-buy-tk15cr-cars-chairmen-mds-1646411",
-      "published_dt": "2026-12-29T18:55:00+06:00",
-      "published_date": "2026-12-29T18:55:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "The higher ceiling applies to banks with gross non-performing loan ratios below 10% and capital adequacy ratios of at least 12.5%, while existing purchase limits remain for other banks.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/21/bangladesh_bank_1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-29T22:27:37.523505+06:00",
-      "last_seen": "2026-12-29T22:27:37.523506+06:00",
-      "posted_at": "2026-12-29T22:32:18.217252+06:00"
-    },
-    "tbsnews.net/world/russia-ukraine-exchange-700-prisoners-war-kyiv-warns-major-missile-attack-1646406": {
-      "title": "Russia, Ukraine to exchange 700 prisoners of war as Kyiv warns of major missile attack",
-      "url": "https://www.tbsnews.net/world/russia-ukraine-exchange-700-prisoners-war-kyiv-warns-major-missile-attack-1646406",
-      "canonical": "tbsnews.net/world/russia-ukraine-exchange-700-prisoners-war-kyiv-warns-major-missile-attack-1646406",
-      "published_dt": "2026-12-29T18:50:00+06:00",
-      "published_date": "2026-12-29T18:50:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "Ukrainian President Volodymyr Zelenskyy said Monday that intelligence reports indicated Russia was preparing another \"massive strike\" against Ukraine this week.",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/08/12/prisoners_of_war.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:37.523561+06:00",
-      "last_seen": "2026-12-29T22:27:37.523562+06:00"
-    },
-    "cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html": {
-      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "canonical": "cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-      "published_dt": "2026-12-29T22:12:58+06:00",
-      "published_date": "2026-12-29T22:12:58+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-29T22:27:39.255682+06:00",
-      "last_seen": "2026-12-29T22:27:39.255685+06:00",
-      "posted_at": "2026-12-29T22:32:34.184611+06:00"
-    },
     "cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html": {
       "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
       "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
@@ -710,56 +402,6 @@
       "first_seen": "2026-12-29T22:27:39.255983+06:00",
       "last_seen": "2026-12-30T13:46:27.558478+06:00"
     },
-    "cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html": {
-      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "canonical": "cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
-      "published_dt": "2026-12-29T20:59:51+06:00",
-      "published_date": "2026-12-29T20:59:51+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-29T22:27:39.256111+06:00",
-      "last_seen": "2026-12-29T22:27:39.256112+06:00",
-      "posted_at": "2026-12-29T22:32:23.563659+06:00"
-    },
-    "cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html": {
-      "title": "Our top 10 things to watch in the stock market Tuesday",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "canonical": "cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "published_dt": "2026-12-29T20:16:41+06:00",
-      "published_date": "2026-12-29T20:16:41+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "Stock futures are muted this morning as Wall Street heads into the final few trading days of the year.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:39.256390+06:00",
-      "last_seen": "2026-12-29T22:27:39.256392+06:00"
-    },
-    "cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html": {
-      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
-      "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "canonical": "cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
-      "published_dt": "2026-12-29T22:16:00+06:00",
-      "published_date": "2026-12-29T22:16:00+06:00",
-      "source": "CNBC",
-      "region": "International",
-      "excerpt": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-29T22:27:39.256616+06:00",
-      "last_seen": "2026-12-29T22:27:39.256618+06:00",
-      "posted_at": "2026-12-29T22:32:29.157453+06:00"
-    },
     "ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd": {
       "title": "Putin joins world leaders in condemning US strikes on Cuba",
       "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
@@ -807,214 +449,6 @@
       "status": "pending",
       "first_seen": "2026-12-29T22:27:39.720478+06:00",
       "last_seen": "2026-12-30T04:38:46.973157+06:00"
-    },
-    "ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625": {
-      "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
-      "url": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
-      "canonical": "ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625",
-      "published_dt": "2026-12-29T19:19:09+06:00",
-      "published_date": "2026-12-29T19:19:09+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbb455acb-27c7-4821-943b-28f00d5a9c51.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:39.720671+06:00",
-      "last_seen": "2026-12-29T22:27:39.720672+06:00"
-    },
-    "tbsnews.net/bangladesh/bnp-standing-committee-member-selima-rahman-dies-1645791": {
-      "title": "BNP Standing Committee member Selima Rahman dies - The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/bnp-standing-committee-member-selima-rahman-dies-1645791",
-      "canonical": "tbsnews.net/bangladesh/bnp-standing-committee-member-selima-rahman-dies-1645791",
-      "published_dt": "2026-12-29T09:35:00+06:00",
-      "published_date": "2026-12-29T09:35:00+06:00",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "excerpt": "BNP Standing Committee member Selima Rahman dies The Business Standard",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:41.042854+06:00",
-      "last_seen": "2026-12-29T22:27:41.042859+06:00"
-    },
-    "dhakatribune.com/world/latin-america/429005/why-cuba%E2%80%99s-economy-is-collapsing": {
-      "title": "Why Cuba’s economy is collapsing - Dhaka Tribune",
-      "url": "https://www.dhakatribune.com/world/latin-america/429005/why-cuba%E2%80%99s-economy-is-collapsing",
-      "canonical": "dhakatribune.com/world/latin-america/429005/why-cuba%E2%80%99s-economy-is-collapsing",
-      "published_dt": "2026-12-29T19:55:07+06:00",
-      "published_date": "2026-12-29T19:55:07+06:00",
-      "source": "Dhaka Tribune",
-      "region": "Bangladesh",
-      "excerpt": "Why Cuba’s economy is collapsing Dhaka Tribune",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:45.145988+06:00",
-      "last_seen": "2026-12-29T22:27:45.145994+06:00"
-    },
-    "epaper.newagebd.net/29-12-2026/16": {
-      "title": "New Age | The Outspoken Daily - New Age BD",
-      "url": "https://epaper.newagebd.net/29-12-2026/16",
-      "canonical": "epaper.newagebd.net/29-12-2026/16",
-      "published_dt": "2026-12-29T13:37:49+06:00",
-      "published_date": "2026-12-29T13:37:49+06:00",
-      "source": "epaper.newagebd.net",
-      "region": "Bangladesh",
-      "excerpt": "New Age | The Outspoken Daily New Age BD",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:46.097279+06:00",
-      "last_seen": "2026-12-29T22:27:46.097283+06:00"
-    },
-    "newagebd.net/post/country/329040/articlelist/112/new-age-business-magazine": {
-      "title": "Not a single brick of AL establishments will be left intact in Bangladesh: Asif - New Age BD",
-      "url": "https://www.newagebd.net/post/country/329040/articlelist/112/new-age-business-magazine",
-      "canonical": "newagebd.net/post/country/329040/articlelist/112/new-age-business-magazine",
-      "published_dt": "2026-12-29T00:18:56+06:00",
-      "published_date": "2026-12-29T00:18:56+06:00",
-      "source": "New Age",
-      "region": "Bangladesh",
-      "excerpt": "Not a single brick of AL establishments will be left intact in Bangladesh: Asif New Age BD",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:46.828862+06:00",
-      "last_seen": "2026-12-29T22:27:46.828867+06:00"
-    },
-    "reuters.com/world/china/global-markets-global-markets-2026-12-29": {
-      "title": "European stocks steady, US futures weaken as AI fears linger - Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-29/",
-      "canonical": "reuters.com/world/china/global-markets-global-markets-2026-12-29",
-      "published_dt": "2026-12-29T18:52:10+06:00",
-      "published_date": "2026-12-29T18:52:10+06:00",
-      "source": "Reuters",
-      "region": "International",
-      "excerpt": "European stocks steady, US futures weaken as AI fears linger Reuters",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:47.486690+06:00",
-      "last_seen": "2026-12-29T22:27:47.486695+06:00"
-    },
-    "reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29": {
-      "title": "Energy stocks lift FTSE 100 as markets weigh US strikes - Reuters",
-      "url": "https://www.reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29/",
-      "canonical": "reuters.com/world/uk/energy-stocks-lift-ftse-100-markets-weigh-us-strikes-2026-12-29",
-      "published_dt": "2026-12-29T16:47:03+06:00",
-      "published_date": "2026-12-29T16:47:03+06:00",
-      "source": "Reuters",
-      "region": "International",
-      "excerpt": "Energy stocks lift FTSE 100 as markets weigh US strikes Reuters",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:48.030753+06:00",
-      "last_seen": "2026-12-29T22:27:48.030758+06:00"
-    },
-    "bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel": {
-      "title": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel - Bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
-      "canonical": "bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
-      "published_dt": "2026-12-29T17:57:18+06:00",
-      "published_date": "2026-12-29T17:57:18+06:00",
-      "source": "Bloomberg",
-      "region": "International",
-      "excerpt": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel Bloomberg.com",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:49.235217+06:00",
-      "last_seen": "2026-12-29T22:27:49.235222+06:00"
-    },
-    "ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84": {
-      "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing - Financial Times",
-      "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-      "canonical": "ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-      "published_dt": "2026-12-29T17:08:44+06:00",
-      "published_date": "2026-12-29T17:08:44+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing Financial Times",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:50.596683+06:00",
-      "last_seen": "2026-12-29T22:27:50.596688+06:00"
-    },
-    "ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b": {
-      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts - Financial Times",
-      "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6",
-      "canonical": "ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b",
-      "published_dt": "2026-12-29T17:43:53+06:00",
-      "published_date": "2026-12-29T17:43:53+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "Tanker profits soar as freight rates hit records amid conflicts and droughts Financial Times",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:50.761636+06:00",
-      "last_seen": "2026-12-29T22:27:50.761645+06:00"
-    },
-    "ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490": {
-      "title": "Charts of the Year 2026 - Financial Times",
-      "url": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6",
-      "canonical": "ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490",
-      "published_dt": "2026-12-29T11:11:36+06:00",
-      "published_date": "2026-12-29T11:11:36+06:00",
-      "source": "Financial Times",
-      "region": "International",
-      "excerpt": "Charts of the Year 2026 Financial Times",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:50.905744+06:00",
-      "last_seen": "2026-12-29T22:27:50.905749+06:00"
-    },
-    "visualcapitalist.com/years-of-salary-to-buy-apartment": {
-      "title": "Ranked: How Many Years of Pay It Takes to Buy an Apartment - Visual Capitalist",
-      "url": "https://www.visualcapitalist.com/years-of-salary-to-buy-apartment/",
-      "canonical": "visualcapitalist.com/years-of-salary-to-buy-apartment",
-      "published_dt": "2026-12-29T18:57:29+06:00",
-      "published_date": "2026-12-29T18:57:29+06:00",
-      "source": "visualcapitalist.com",
-      "region": "International",
-      "excerpt": "Ranked: How Many Years of Pay It Takes to Buy an Apartment Visual Capitalist",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:52.112016+06:00",
-      "last_seen": "2026-12-29T22:27:52.112022+06:00"
-    },
-    "economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots": {
-      "title": "Ironing man: rise of the home robots - The Economist",
-      "url": "https://www.economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots",
-      "canonical": "economist.com/podcasts/2026/12/29/ironing-man-rise-of-the-home-robots",
-      "published_dt": "2026-12-29T17:17:28+06:00",
-      "published_date": "2026-12-29T17:17:28+06:00",
-      "source": "economist.com",
-      "region": "International",
-      "excerpt": "Ironing man: rise of the home robots The Economist",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T22:27:53.244412+06:00",
-      "last_seen": "2026-12-29T22:27:53.244417+06:00"
     },
     "tbsnews.net/bangladesh/moheshkhali-master-plan-targets-15-lakh-direct-25-lakh-indirect-jobs-1646661": {
       "title": "Moheshkhali master plan targets 1.5 lakh direct, 25 lakh indirect jobs",
@@ -6785,7 +6219,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T04:38:16.851972+06:00",
-      "last_seen": "2027-01-02T21:14:32.193631+06:00"
+      "last_seen": "2027-01-03T02:37:46.966747+06:00"
     },
     "ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555": {
       "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
@@ -7412,7 +6846,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T13:38:41.887185+06:00",
-      "last_seen": "2027-01-02T21:14:33.266142+06:00"
+      "last_seen": "2027-01-03T02:37:47.594129+06:00"
     },
     "ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219": {
       "title": "Trump gambles against battle-hardened Iran",
@@ -8149,7 +7583,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:30.571217+06:00",
-      "last_seen": "2027-01-02T21:14:30.571221+06:00"
+      "last_seen": "2027-01-03T02:37:43.535218+06:00"
     },
     "tbsnews.net/bangladesh/conspiracy-hatched-petrapole-bangladesh-thwarted-it-benapole-swapon-1649746": {
       "title": "Conspiracy hatched in Petrapole, Bangladesh thwarted it in Benapole: Swapon",
@@ -8165,7 +7599,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:30.571336+06:00",
-      "last_seen": "2027-01-02T21:14:30.571339+06:00"
+      "last_seen": "2027-01-03T02:37:43.535269+06:00"
     },
     "tbsnews.net/bangladesh/crime/gunmen-open-fire-lazz-pharmas-khulna-outlet-1649741": {
       "title": "Gunmen open fire at Lazz Pharma's Khulna outlet",
@@ -8181,7 +7615,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:30.571437+06:00",
-      "last_seen": "2027-01-02T21:14:30.571439+06:00"
+      "last_seen": "2027-01-03T02:37:43.535317+06:00"
     },
     "tbsnews.net/bangladesh/dhaka-issues-urgent-safety-advisory-bangladeshis-middle-east-1649731": {
       "title": "Dhaka issues urgent safety advisory for Bangladeshis in Middle East",
@@ -8197,7 +7631,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:30.571514+06:00",
-      "last_seen": "2027-01-02T21:14:30.571516+06:00"
+      "last_seen": "2027-01-03T02:37:43.535364+06:00"
     },
     "tbsnews.net/bangladesh/stay-alert-protect-peace-and-stability-khosru-urges-bnp-leaders-1649736": {
       "title": "Stay alert to protect peace and stability, Khosru urges BNP leaders",
@@ -8389,9 +7823,10 @@
       "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/02/znnuuugg2zirlpvnxcm3xrtcki.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2027-01-02T21:14:30.572301+06:00",
-      "last_seen": "2027-01-02T21:14:30.572302+06:00"
+      "last_seen": "2027-01-02T21:14:30.572302+06:00",
+      "posted_at": "2027-01-03T02:42:32.262281+06:00"
     },
     "tbsnews.net/worldbiz/middle-east/least-60-killed-us-israeli-strikes-across-iran-officials-say-1649591": {
       "title": "At least 97 killed in US-Israeli strikes on Iran as Tehran retaliates across region",
@@ -8472,7 +7907,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:32.179280+06:00",
-      "last_seen": "2027-01-02T21:14:32.179282+06:00"
+      "last_seen": "2027-01-03T02:37:46.956795+06:00"
     },
     "cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html": {
       "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
@@ -8488,7 +7923,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:32.179358+06:00",
-      "last_seen": "2027-01-02T21:14:32.179360+06:00"
+      "last_seen": "2027-01-03T02:37:46.956854+06:00"
     },
     "cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html": {
       "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
@@ -8504,7 +7939,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:32.193329+06:00",
-      "last_seen": "2027-01-02T21:14:32.193337+06:00"
+      "last_seen": "2027-01-03T02:37:46.966543+06:00"
     },
     "cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html": {
       "title": "Domain experts: How industry experience can help you land your dream AI job",
@@ -8518,9 +7953,10 @@
       "image": "",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2027-01-02T21:14:32.193556+06:00",
-      "last_seen": "2027-01-02T21:14:32.193558+06:00"
+      "last_seen": "2027-01-03T02:37:46.966681+06:00",
+      "posted_at": "2027-01-03T02:42:50.503407+06:00"
     },
     "ft.com/content/573a552b-e90b-4888-95d1-1ff81c9b3e56": {
       "title": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war",
@@ -8536,7 +7972,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:33.265659+06:00",
-      "last_seen": "2027-01-02T21:14:33.265661+06:00"
+      "last_seen": "2027-01-03T02:37:47.593584+06:00"
     },
     "ft.com/content/479ba59a-bc23-4b32-9f00-530fb9ad3e40": {
       "title": "Attacks severely disrupt Gulf air travel",
@@ -8552,7 +7988,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:33.265756+06:00",
-      "last_seen": "2027-01-02T21:14:33.265758+06:00"
+      "last_seen": "2027-01-03T02:37:47.594021+06:00"
     },
     "ft.com/content/bd11f3ce-65b6-4442-9604-65edcbbde3c9": {
       "title": "Trump’s Iran strikes deepen rift with western allies",
@@ -8568,7 +8004,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:33.265842+06:00",
-      "last_seen": "2027-01-02T21:14:33.265844+06:00"
+      "last_seen": "2027-01-03T02:37:47.594074+06:00"
     },
     "ft.com/content/80fbabf2-3ebc-4962-b5aa-47ea2bec6f3f": {
       "title": "What is the ‘Mother of all bombs’?",
@@ -8584,7 +8020,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-02T21:14:33.265998+06:00",
-      "last_seen": "2027-01-02T21:14:33.266001+06:00"
+      "last_seen": "2027-01-03T02:37:47.594238+06:00"
     },
     "ft.com/content/1aff7b05-fdfb-4e57-bd17-b3e7ee918444": {
       "title": "Tesla posts record sales but fails to reclaim EV crown from BYD",
@@ -8793,9 +8229,10 @@
       "image": "https://s.yimg.com/lo/mysterio/api/9627152e5aed47a6456d33ec458b99eb20c071e7a28c611423ead0c44364c307/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2Fb9c99b518bbe39bfec41e3c39a8b592f.jpg",
       "discovery": "exa_fallback",
       "source_pool": "fallback",
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2027-01-02T21:14:44.954262+06:00",
-      "last_seen": "2027-01-02T21:14:44.954266+06:00"
+      "last_seen": "2027-01-02T21:14:44.954266+06:00",
+      "posted_at": "2027-01-03T02:42:44.975662+06:00"
     },
     "investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708": {
       "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst By Investing.com",
@@ -8828,34 +8265,459 @@
       "status": "pending",
       "first_seen": "2027-01-02T21:14:45.432642+06:00",
       "last_seen": "2027-01-02T21:14:45.432646+06:00"
+    },
+    "tbsnews.net/bangladesh/12-bangladeshis-killed-missile-strike-riyadh-factory-1649876": {
+      "title": "12 Bangladeshis killed in missile strike on Riyadh factory",
+      "url": "https://www.tbsnews.net/bangladesh/12-bangladeshis-killed-missile-strike-riyadh-factory-1649876",
+      "canonical": "tbsnews.net/bangladesh/12-bangladeshis-killed-missile-strike-riyadh-factory-1649876",
+      "published_dt": "2027-01-03T01:10:00+06:00",
+      "published_date": "2027-01-03T01:10:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Several others injured at Al-Mashail industrial facility; Bangladesh embassy contacts Saudi authorities over casualties.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/03/strike_in_riyadh.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-03T02:37:43.534330+06:00",
+      "last_seen": "2027-01-03T02:37:43.534333+06:00",
+      "posted_at": "2027-01-03T02:42:39.858146+06:00"
+    },
+    "tbsnews.net/bangladesh/murder-case-filed-after-schoolteacher-wife-and-son-found-dead-brahmanbaria-1649871": {
+      "title": "Murder case filed after schoolteacher, wife and son found dead in Brahmanbaria",
+      "url": "https://www.tbsnews.net/bangladesh/murder-case-filed-after-schoolteacher-wife-and-son-found-dead-brahmanbaria-1649871",
+      "canonical": "tbsnews.net/bangladesh/murder-case-filed-after-schoolteacher-wife-and-son-found-dead-brahmanbaria-1649871",
+      "published_dt": "2027-01-03T01:05:00+06:00",
+      "published_date": "2027-01-03T01:05:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "The wife's mother suspects the teacher killed his wife and child before taking his own life.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/02/cc.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534423+06:00",
+      "last_seen": "2027-01-03T02:37:43.534424+06:00"
+    },
+    "tbsnews.net/bangladesh/crime/25-arrested-over-attack-vandalism-fatikchhari-police-station-1649866": {
+      "title": "25 arrested over attack, vandalism at Fatikchhari Police Station",
+      "url": "https://www.tbsnews.net/bangladesh/crime/25-arrested-over-attack-vandalism-fatikchhari-police-station-1649866",
+      "canonical": "tbsnews.net/bangladesh/crime/25-arrested-over-attack-vandalism-fatikchhari-police-station-1649866",
+      "published_dt": "2027-01-03T00:45:00+06:00",
+      "published_date": "2027-01-03T00:45:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Police identify suspects through video footage; case names 255 people and 2,000 unidentified others.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2022/05/10/arrest-tbs.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534490+06:00",
+      "last_seen": "2027-01-03T02:37:43.534491+06:00"
+    },
+    "tbsnews.net/economy/aviation/middle-east-crisis-disrupts-six-dhaka-flights-affects-1586-passengers-1649861": {
+      "title": "Middle East crisis disrupts six Dhaka flights, affects 1,586 passengers",
+      "url": "https://www.tbsnews.net/economy/aviation/middle-east-crisis-disrupts-six-dhaka-flights-affects-1586-passengers-1649861",
+      "canonical": "tbsnews.net/economy/aviation/middle-east-crisis-disrupts-six-dhaka-flights-affects-1586-passengers-1649861",
+      "published_dt": "2027-01-03T00:40:00+06:00",
+      "published_date": "2027-01-03T00:40:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Five airlines report schedule changes, delays and cancellations amid escalating regional security concerns.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/01/31/worlds-busiest-airports-1.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2027-01-03T02:37:43.534545+06:00",
+      "last_seen": "2027-01-03T02:37:43.534546+06:00",
+      "posted_at": "2027-01-03T02:42:25.184319+06:00"
+    },
+    "tbsnews.net/world/uk-says-it-neither-joined-nor-supports-us-israeli-strikes-iran-report-1649856": {
+      "title": "UK says it neither joined nor supports US-Israeli strikes on Iran: Report",
+      "url": "https://www.tbsnews.net/world/uk-says-it-neither-joined-nor-supports-us-israeli-strikes-iran-report-1649856",
+      "canonical": "tbsnews.net/world/uk-says-it-neither-joined-nor-supports-us-israeli-strikes-iran-report-1649856",
+      "published_dt": "2027-01-03T00:20:00+06:00",
+      "published_date": "2027-01-03T00:20:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Prime Minister Andy Burnham tells the BBC that military action is not the answer and calls for stronger economic pressure on Tehran instead.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/11/13/andy_burnham.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534603+06:00",
+      "last_seen": "2027-01-03T02:37:43.534603+06:00"
+    },
+    "tbsnews.net/economy/aviation/biman-cancels-dhaka-dammam-dhaka-flights-3-january-1649831": {
+      "title": "Biman cancels Dhaka-Dammam-Dhaka flights for 3 January",
+      "url": "https://www.tbsnews.net/economy/aviation/biman-cancels-dhaka-dammam-dhaka-flights-3-january-1649831",
+      "canonical": "tbsnews.net/economy/aviation/biman-cancels-dhaka-dammam-dhaka-flights-3-january-1649831",
+      "published_dt": "2027-01-02T22:05:00+06:00",
+      "published_date": "2027-01-02T22:05:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Passengers affected by the cancellations have been advised to contact the airline for rebooking or refunds.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/02/biman_737.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534654+06:00",
+      "last_seen": "2027-01-03T02:37:43.534655+06:00"
+    },
+    "tbsnews.net/bangladesh/no-controversial-elections-past-ones-be-held-again-state-minister-1649821": {
+      "title": "No controversial elections like past ones to be held again: State minister",
+      "url": "https://www.tbsnews.net/bangladesh/no-controversial-elections-past-ones-be-held-again-state-minister-1649821",
+      "canonical": "tbsnews.net/bangladesh/no-controversial-elections-past-ones-be-held-again-state-minister-1649821",
+      "published_dt": "2027-01-02T22:00:00+06:00",
+      "published_date": "2027-01-02T22:00:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Mir Shah Alam pledges full government support to EC; local government polls will not use party symbols.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/02/145618.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534715+06:00",
+      "last_seen": "2027-01-03T02:37:43.534716+06:00"
+    },
+    "tbsnews.net/bangladesh/60-tonnes-explosives-india-arrive-benapole-port-1649816": {
+      "title": "60 tonnes of explosives from India arrive at Benapole Port",
+      "url": "https://www.tbsnews.net/bangladesh/60-tonnes-explosives-india-arrive-benapole-port-1649816",
+      "canonical": "tbsnews.net/bangladesh/60-tonnes-explosives-india-arrive-benapole-port-1649816",
+      "published_dt": "2027-01-02T21:55:00+06:00",
+      "published_date": "2027-01-02T21:55:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Madhyapara Granite Mining Company imported the consignment for its mining project in Dinajpur; shipment held under tight security.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/12/29/benapole.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534765+06:00",
+      "last_seen": "2027-01-03T02:37:43.534766+06:00"
+    },
+    "tbsnews.net/bangladesh/court/sheikh-hasinas-uncle-lipu-son-placed-6-day-remand-anti-terrorism-case-1649811": {
+      "title": "Sheikh Hasina's uncle Lipu, son placed on 6-day remand in anti-terrorism case",
+      "url": "https://www.tbsnews.net/bangladesh/court/sheikh-hasinas-uncle-lipu-son-placed-6-day-remand-anti-terrorism-case-1649811",
+      "canonical": "tbsnews.net/bangladesh/court/sheikh-hasinas-uncle-lipu-son-placed-6-day-remand-anti-terrorism-case-1649811",
+      "published_dt": "2027-01-02T21:55:00+06:00",
+      "published_date": "2027-01-02T21:55:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Police sought 10 days to question the former Milk Vita chairman and his son over alleged bomb explosions in Dhaka's Mohammadpur.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2023/02/01/court._photo_reuters.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534815+06:00",
+      "last_seen": "2027-01-03T02:37:43.534815+06:00"
+    },
+    "tbsnews.net/bangladesh/bsec-launches-probe-far-chemicals-operations-assets-and-merger-1649806": {
+      "title": "BSEC launches probe into Far Chemical's operations, assets and merger",
+      "url": "https://www.tbsnews.net/bangladesh/bsec-launches-probe-far-chemicals-operations-assets-and-merger-1649806",
+      "canonical": "tbsnews.net/bangladesh/bsec-launches-probe-far-chemicals-operations-assets-and-merger-1649806",
+      "published_dt": "2027-01-02T21:50:00+06:00",
+      "published_date": "2027-01-02T21:50:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Regulator forms three-member probe panel to verify the company's physical assets, financial disclosures, and merger compliance.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2026/10/18/bsec_stock.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534864+06:00",
+      "last_seen": "2027-01-03T02:37:43.534865+06:00"
+    },
+    "tbsnews.net/economy/stocks/shinepukur-ceramics-posts-1636-profit-growth-q1-1649796": {
+      "title": "Shinepukur Ceramics posts 16.36% profit growth in Q1",
+      "url": "https://www.tbsnews.net/economy/stocks/shinepukur-ceramics-posts-1636-profit-growth-q1-1649796",
+      "canonical": "tbsnews.net/economy/stocks/shinepukur-ceramics-posts-1636-profit-growth-q1-1649796",
+      "published_dt": "2027-01-02T21:45:00+06:00",
+      "published_date": "2027-01-02T21:45:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Q1 net profit reaches Tk1.75 crore on modest revenue growth and lower financing costs.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2020/12/19/shinepukur_ceramics_ltd.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534913+06:00",
+      "last_seen": "2027-01-03T02:37:43.534914+06:00"
+    },
+    "tbsnews.net/economy/stocks/who-really-benefits-bangladeshs-ipo-pricing-will-new-ipo-rules-fix-problem-1649801": {
+      "title": "Who really benefits from Bangladesh's IPO pricing? Will the new IPO rules fix the problem?",
+      "url": "https://www.tbsnews.net/economy/stocks/who-really-benefits-bangladeshs-ipo-pricing-will-new-ipo-rules-fix-problem-1649801",
+      "canonical": "tbsnews.net/economy/stocks/who-really-benefits-bangladeshs-ipo-pricing-will-new-ipo-rules-fix-problem-1649801",
+      "published_dt": "2027-01-02T21:45:00+06:00",
+      "published_date": "2027-01-02T21:45:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "An analysis of 118 main-board IPOs that started trading on the Dhaka Stock Exchange (DSE) between September 2009 and July 2024 reveals a striking pattern. Investors who received shares at the offer price generally earned substantial gains.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2020/12/30/ipo-india.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.534967+06:00",
+      "last_seen": "2027-01-03T02:37:43.534968+06:00"
+    },
+    "tbsnews.net/economy/stocks/political-easing-lifts-dsex-118-points-final-trading-week-2026-1649781": {
+      "title": "Political easing lifts DSEX 118 points in final trading week of 2026",
+      "url": "https://www.tbsnews.net/economy/stocks/political-easing-lifts-dsex-118-points-final-trading-week-2026-1649781",
+      "canonical": "tbsnews.net/economy/stocks/political-easing-lifts-dsex-118-points-final-trading-week-2026-1649781",
+      "published_dt": "2027-01-02T21:45:00+06:00",
+      "published_date": "2027-01-02T21:45:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "The DSEX rose 2.11% to 5,723 points over four trading sessions, while average daily turnover increased 7.17% to Tk960 crore, as broad-based gains helped the market recover its previous week's losses.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2024/11/05/dsex.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.535020+06:00",
+      "last_seen": "2027-01-03T02:37:43.535021+06:00"
+    },
+    "tbsnews.net/bangladesh/30-more-arrested-joint-operations-across-10-districts-1649776": {
+      "title": "30 more arrested in joint operations across 10 districts",
+      "url": "https://www.tbsnews.net/bangladesh/30-more-arrested-joint-operations-across-10-districts-1649776",
+      "canonical": "tbsnews.net/bangladesh/30-more-arrested-joint-operations-across-10-districts-1649776",
+      "published_dt": "2027-01-02T21:40:00+06:00",
+      "published_date": "2027-01-02T21:40:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "Total arrests reach 59 in 27 operations over two days, according to the Home Affairs Ministry.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2022/09/01/1660100471-four-arrested-with-hoarded-diesel-stock-l.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.535068+06:00",
+      "last_seen": "2027-01-03T02:37:43.535069+06:00"
+    },
+    "tbsnews.net/economy/middle-east-conflict-could-complicate-bangladeshs-economic-recovery-rapid-chairman-1649771": {
+      "title": "Middle East conflict could complicate Bangladesh's economic recovery: RAPID chairman",
+      "url": "https://www.tbsnews.net/economy/middle-east-conflict-could-complicate-bangladeshs-economic-recovery-rapid-chairman-1649771",
+      "canonical": "tbsnews.net/economy/middle-east-conflict-could-complicate-bangladeshs-economic-recovery-rapid-chairman-1649771",
+      "published_dt": "2027-01-02T21:25:00+06:00",
+      "published_date": "2027-01-02T21:25:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "MA Razzaque warns of energy supply disruptions, prolonged inflation, weaker remittance flows and mounting pressure on export competitiveness",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2022/04/19/-abdur-razzaque-chairman-rapid.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.535117+06:00",
+      "last_seen": "2027-01-03T02:37:43.535118+06:00"
+    },
+    "tbsnews.net/bangladesh/fascist-robbers-must-not-be-allowed-country-again-pm-1649766": {
+      "title": "Fascist robbers must not be allowed into the country again: PM",
+      "url": "https://www.tbsnews.net/bangladesh/fascist-robbers-must-not-be-allowed-country-again-pm-1649766",
+      "canonical": "tbsnews.net/bangladesh/fascist-robbers-must-not-be-allowed-country-again-pm-1649766",
+      "published_dt": "2027-01-02T21:10:00+06:00",
+      "published_date": "2027-01-02T21:10:00+06:00",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "excerpt": "The previous regime looted the country's wealth and resources and siphoned them abroad. “Are they any less than robbers?” the prime minister asks.",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/big_1/public/images/2027/01/02/prime_minister_at_patuakhali.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:43.535168+06:00",
+      "last_seen": "2027-01-03T02:37:43.535169+06:00"
+    },
+    "cnbc.com/2027/01/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strike-.html": {
+      "title": "Iran's Supreme Leader Mojtaba Khamenei killed in U.S.-Israeli strike, Trump announces",
+      "url": "https://www.cnbc.com/2027/01/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strike-.html",
+      "canonical": "cnbc.com/2027/01/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-us-israeli-strike-.html",
+      "published_dt": "2027-01-03T00:14:54+06:00",
+      "published_date": "2027-01-03T00:14:54+06:00",
+      "source": "CNBC",
+      "region": "International",
+      "excerpt": "The U.S. president confirmed the death of the Ayatollah in a Truth Social post.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:46.956722+06:00",
+      "last_seen": "2027-01-03T02:37:46.956724+06:00"
+    },
+    "cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html": {
+      "title": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
+      "url": "https://www.cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+      "canonical": "cnbc.com/make-it/2027/01/02/new-years-resolutions-how-to-stick-with-them.html",
+      "published_dt": "2027-01-02T21:00:01+06:00",
+      "published_date": "2027-01-02T21:00:01+06:00",
+      "source": "CNBC",
+      "region": "International",
+      "excerpt": "\"January creates a false sense of urgency,\" writes psychologist Sabrina Romanoff. To really make a change in the new year, she says that the key is to do less.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:46.966848+06:00",
+      "last_seen": "2027-01-03T02:37:46.966849+06:00"
+    },
+    "cnbc.com/make-it/2027/01/02/hosting-at-home-lessons-building-community.html": {
+      "title": "I hosted more than 30 times during my first full year as a homeowner—what it taught me about the connections people crave",
+      "url": "https://www.cnbc.com/make-it/2027/01/02/hosting-at-home-lessons-building-community.html",
+      "canonical": "cnbc.com/make-it/2027/01/02/hosting-at-home-lessons-building-community.html",
+      "published_dt": "2027-01-02T23:00:01+06:00",
+      "published_date": "2027-01-02T23:00:01+06:00",
+      "source": "CNBC",
+      "region": "International",
+      "excerpt": "In her first full year in her new home, Nicoletta Richardson hosted over 30 times. She shares what she learned about cultivating a real sense of belonging.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:46.966904+06:00",
+      "last_seen": "2027-01-03T02:37:46.966905+06:00"
+    },
+    "cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html": {
+      "title": "What I misjudged about the stock market heading into 2027",
+      "url": "https://www.cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html",
+      "canonical": "cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html",
+      "published_dt": "2027-01-03T01:24:24+06:00",
+      "published_date": "2027-01-03T01:24:24+06:00",
+      "source": "CNBC",
+      "region": "International",
+      "excerpt": "Permit me to indulge in some self-flagellation as I recount what led me to commit capital at what now looks like an inopportune time.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:46.966957+06:00",
+      "last_seen": "2027-01-03T02:37:46.966958+06:00"
+    },
+    "cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html": {
+      "title": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+      "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+      "canonical": "cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+      "published_dt": "2027-01-02T23:28:55+06:00",
+      "published_date": "2027-01-02T23:28:55+06:00",
+      "source": "CNBC",
+      "region": "International",
+      "excerpt": "Stocks stumble into year-end as AI concerns mount. We're betting on two industry leaders.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:46.967169+06:00",
+      "last_seen": "2027-01-03T02:37:46.967170+06:00"
+    },
+    "ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce": {
+      "title": "Iran’s elusive supreme leader becomes a target",
+      "url": "https://www.ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce?syn-25a6b1a6=1",
+      "canonical": "ft.com/content/761a8590-05ec-467a-ba8c-9edf282261ce",
+      "published_dt": "2027-01-03T00:56:29+06:00",
+      "published_date": "2027-01-03T00:56:29+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "Mojtaba Khamenei governed from the shadows. Now Iranians are waiting to learn his fate",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe28c09d8-0644-4e1c-bbff-cb02673597d2.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.593658+06:00",
+      "last_seen": "2027-01-03T02:37:47.593659+06:00"
+    },
+    "ft.com/content/4168d9cf-e757-4660-bce7-4c4181943406": {
+      "title": "Iran military briefing: what has been targeted so far?",
+      "url": "https://www.ft.com/content/4168d9cf-e757-4660-bce7-4c4181943406?syn-25a6b1a6=1",
+      "canonical": "ft.com/content/4168d9cf-e757-4660-bce7-4c4181943406",
+      "published_dt": "2027-01-03T01:39:27+06:00",
+      "published_date": "2027-01-03T01:39:27+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "The US and Israel’s wide-ranging attacks have provoked fierce retaliation across the Middle East in a new round of destructive conflict",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F90cbfe8a-0873-4007-98e9-6032243c98d3.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.593734+06:00",
+      "last_seen": "2027-01-03T02:37:47.593735+06:00"
+    },
+    "ft.com/content/3c236ee0-b762-45da-8b75-9473a3b3006e": {
+      "title": "Trump lashes out at Tehran — and Democrats — as he reignites Middle East war",
+      "url": "https://www.ft.com/content/3c236ee0-b762-45da-8b75-9473a3b3006e?syn-25a6b1a6=1",
+      "canonical": "ft.com/content/3c236ee0-b762-45da-8b75-9473a3b3006e",
+      "published_dt": "2027-01-03T02:13:38+06:00",
+      "published_date": "2027-01-03T02:13:38+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "US president amps up bellicose rhetoric on Iranian threats in defiance of attempts by opponents in Congress to rein him in",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F5329b2ec-25b7-4b21-b7b9-965e5f4dd10a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.593795+06:00",
+      "last_seen": "2027-01-03T02:37:47.593796+06:00"
+    },
+    "ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b": {
+      "title": "Why Eisenkot took Israel back to war with Iran",
+      "url": "https://www.ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b",
+      "canonical": "ft.com/content/058b2816-8d3f-4cca-827c-b6d3d463531b",
+      "published_dt": "2027-01-02T23:57:55+06:00",
+      "published_date": "2027-01-02T23:57:55+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "Despite previously saying Tehran posed no ‘immediate threat’, new prime minister has hardened his stance since meeting Donald Trump",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3e172462-a165-4933-bf27-2a39fd352b19.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.593854+06:00",
+      "last_seen": "2027-01-03T02:37:47.593855+06:00"
+    },
+    "ft.com/content/434af4cf-3128-4196-84c2-052852cda372": {
+      "title": "Trump is doubling down on a poor Iran bet",
+      "url": "https://www.ft.com/content/434af4cf-3128-4196-84c2-052852cda372?syn-25a6b1a6=1",
+      "canonical": "ft.com/content/434af4cf-3128-4196-84c2-052852cda372",
+      "published_dt": "2027-01-03T00:22:09+06:00",
+      "published_date": "2027-01-03T00:22:09+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "The question now is who will curb the US president’s growing belligerence",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff7ce064c-82c4-48df-8a04-e2c433317eeb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.593911+06:00",
+      "last_seen": "2027-01-03T02:37:47.593912+06:00"
+    },
+    "ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d": {
+      "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+      "url": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1",
+      "canonical": "ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d",
+      "published_dt": "2027-01-02T23:20:04+06:00",
+      "published_date": "2027-01-02T23:20:04+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "Renewed US-Israeli strikes and Iranian retaliation threaten to disrupt oil and gas exports from the region",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F1a39c7c5-9fce-40ba-9a21-0590a0d37110.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.593966+06:00",
+      "last_seen": "2027-01-03T02:37:47.593967+06:00"
+    },
+    "ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88": {
+      "title": "Tehran residents brace for prolonged conflict",
+      "url": "https://www.ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88?syn-25a6b1a6=1",
+      "canonical": "ft.com/content/638e5d26-7092-44db-b300-c3bda5804b88",
+      "published_dt": "2027-01-02T21:44:17+06:00",
+      "published_date": "2027-01-02T21:44:17+06:00",
+      "source": "Financial Times",
+      "region": "International",
+      "excerpt": "Renewed US-Israeli strikes on the Iranian capital overnight were the most intense since the first weeks of the war last year",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa906f55b-1111-424b-b9ca-632cb4d53211.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-03T02:37:47.594184+06:00",
+      "last_seen": "2027-01-03T02:37:47.594185+06:00"
     }
   },
   "events": {
-    "call_money_rate_fall": {
-      "event_id": "call_money_rate_fall",
-      "canonical_url": "tbsnews.net/economy/banking/call-money-rates-fall-weak-credit-demand-boosts-bank-liquidity-1622746",
-      "original_url": "https://www.tbsnews.net/economy/banking/call-money-rates-fall-weak-credit-demand-boosts-bank-liquidity-1622746",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "topic": "Banking",
-      "institution": "Bangladesh Bank",
-      "event_cluster_id": "evt_e8e0309cc1",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Bangladesh Call Money Rates Slip to 8.62% Amid Weak Credit Demand",
-      "summary": "Weak private‑sector loan demand and abundant bank liquidity pushed Bangladesh’s weighted average call money rate down to 8.62% in October, signaling easing short‑term borrowing costs.",
-      "highlights": [
-        "Bangladesh Bank cut its policy rate to 9.5% in July",
-        "Treasury bill yields fell to 8.10% for 91‑day bills",
-        "Bank liquid assets exceeded the statutory liquidity requirement by Tk4.41 lakh crore"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-03T23:50:00+06:00",
-      "selected_at": "2026-12-04T08:01:08.577286+06:00",
-      "status": "published",
-      "message_id": 1809
-    },
     "global_buyers_price_support": {
       "event_id": "global_buyers_price_support",
       "canonical_url": "today.thefinancialexpress.com.bd/print/government-to-seek-global-buyers-price-support-1796323335",
@@ -8906,79 +8768,6 @@
       "status": "published",
       "message_id": 1811
     },
-    "tesla_and_spacex_aiming_to_announce_merger_by_christmas_sources_tell_cnbc": {
-      "event_id": "tesla_and_spacex_aiming_to_announce_merger_by_christmas_sources_tell_cnbc",
-      "canonical_url": "cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "original_url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "source": "CNBC",
-      "region": "International",
-      "topic": "Global Economy",
-      "institution": "Tesla/SpaceX",
-      "event_cluster_id": "evt_36eb1f3a56",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Tesla and SpaceX Target Year‑End Merger Amid Heated Negotiations",
-      "summary": "Elon Musk’s Tesla and SpaceX are racing to finalize a megamerger before Christmas, with shareholders awaiting details on the exchange ratio and regulatory hurdles.",
-      "highlights": [
-        "SpaceX’s market cap stands at $1.9 trillion, while Tesla is valued around $1.7 trillion.",
-        "Musk holds 80% voting control at SpaceX and about 20% of Tesla’s shares, but claims to be a conflicted party in talks."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-04T01:55:57+06:00",
-      "selected_at": "2026-12-04T08:01:26.317216+06:00",
-      "status": "published",
-      "message_id": 1812
-    },
-    "regulator_wants_to_rein_in_prediction_markets_incentive_programs_marketing_practices": {
-      "event_id": "regulator_wants_to_rein_in_prediction_markets_incentive_programs_marketing_practices",
-      "canonical_url": "cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "original_url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "source": "CNBC",
-      "region": "International",
-      "topic": "Global Economy",
-      "institution": "CFTC",
-      "event_cluster_id": "evt_0e36971a5e",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "CFTC Moves to Tighten Incentives and Marketing on Prediction Markets",
-      "summary": "The CFTC proposed new rules requiring review of incentive payouts and banning misleading advertising by prediction‑market exchanges to better protect retail traders.",
-      "highlights": [
-        "Proposed rules would make exchanges liable for third‑party ads and prohibit claims that derivatives are suitable for all persons.",
-        "Incentive programs like those of Kalshi and Polymarket would need CFTC approval before launch."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-04T01:08:31+06:00",
-      "selected_at": "2026-12-04T08:01:31.137274+06:00",
-      "status": "published",
-      "message_id": 1813
-    },
-    "gold_jumps_almost_3_as_bitcoin_slides_on_latest_encryption_panic": {
-      "event_id": "gold_jumps_almost_3_as_bitcoin_slides_on_latest_encryption_panic",
-      "canonical_url": "cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "original_url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "source": "CNBC",
-      "region": "International",
-      "topic": "Commodities",
-      "institution": "CNBC",
-      "event_cluster_id": "evt_ff058c6bfd",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Gold surges 3% as Bitcoin drops amid quantum encryption concerns",
-      "summary": "Gold futures rose nearly 3% to $3,785 per ounce while Bitcoin fell 13% as investors reacted to warnings about quantum‑ready encryption threats.",
-      "highlights": [
-        "Gold futures jumped to $3,785 an ounce, up almost 3%.",
-        "Bitcoin slid 13%, approaching its lowest level since 2024.",
-        "Major U.S. tech firms urged a shift to post‑quantum encryption standards."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-04T02:04:53+06:00",
-      "selected_at": "2026-12-04T08:01:36.528008+06:00",
-      "status": "published",
-      "message_id": 1814
-    },
     "bb_sells_129_5m_more_to_calm_forex_market": {
       "event_id": "bb_sells_129_5m_more_to_calm_forex_market",
       "canonical_url": "thedailystar.net/business/economy/news/bb-sells-1295m-more-calm-forex-market-4339741",
@@ -9028,31 +8817,6 @@
       "selected_at": "2026-12-04T19:48:52.221619+06:00",
       "status": "published",
       "message_id": 1816
-    },
-    "sme_listed_firms_allowed_digital_agms_egms_subject_to_dividend_conditions": {
-      "event_id": "sme_listed_firms_allowed_digital_agms_egms_subject_to_dividend_conditions",
-      "canonical_url": "tbsnews.net/economy/stocks/sme-listed-firms-allowed-digital-agms-egms-subject-dividend-conditions-1622661",
-      "original_url": "https://www.tbsnews.net/economy/stocks/sme-listed-firms-allowed-digital-agms-egms-subject-dividend-conditions-1622661",
-      "source": "The Business Standard",
-      "region": "Bangladesh",
-      "topic": "DSE and CSE",
-      "institution": "BSEC",
-      "event_cluster_id": "evt_71dc6aed83",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "BSEC Allows Digital AGMs for SME-Listed Firms with Dividend Conditions",
-      "summary": "SME-listed companies on Bangladesh’s stock exchange can now hold digital AGMs and EGMs if they meet a minimum cash or stock dividend threshold for the year.",
-      "highlights": [
-        "Minimum dividend requirement is at least 5% cash, 10% stock, or a mix thereof.",
-        "BSEC approved the rule at its 1,040th meeting on 24 November.",
-        "Main-board firms qualify by ‘A’ category status or a 5% cash dividend, unlike SME rules."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-03T21:40:00+06:00",
-      "selected_at": "2026-12-04T19:48:57.411777+06:00",
-      "status": "published",
-      "message_id": 1817
     },
     "nov_payroll_decline": {
       "event_id": "nov_payroll_decline",
@@ -17599,6 +17363,128 @@
       "selected_at": "2027-01-02T21:20:38.598966+06:00",
       "status": "published",
       "message_id": 2165
+    },
+    "middle_east_crisis_disrupts_six_dhaka_flights_affects_1_586_passengers": {
+      "event_id": "middle_east_crisis_disrupts_six_dhaka_flights_affects_1_586_passengers",
+      "canonical_url": "tbsnews.net/economy/aviation/middle-east-crisis-disrupts-six-dhaka-flights-affects-1586-passengers-1649861",
+      "original_url": "https://www.tbsnews.net/economy/aviation/middle-east-crisis-disrupts-six-dhaka-flights-affects-1586-passengers-1649861",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Economy",
+      "institution": "Biman Bangladesh Airlines / Other airlines",
+      "event_cluster_id": "evt_cb4ac4dca5",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Middle East Security Crisis Disrupts Six Dhaka Flights, Affects 1,586 Passengers",
+      "summary": "Escalating tensions in the Middle East forced five airlines to alter schedules, delay or cancel six Dhaka‑origin flights, leaving roughly 1,586 travelers seeking alternatives.",
+      "highlights": [
+        "Flights operated by Biman Bangladesh Airlines, US‑Bangla Airlines, Air Arabia, Emirates and Qatar Airways were affected.",
+        "Passengers advised to reconfirm schedules via airline official channels."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-03T00:40:00+06:00",
+      "selected_at": "2027-01-03T02:42:25.184411+06:00",
+      "status": "published",
+      "message_id": 2166
+    },
+    "oil_price_seen_surging_towards_100_after_us_attacks_on_iran": {
+      "event_id": "oil_price_seen_surging_towards_100_after_us_attacks_on_iran",
+      "canonical_url": "tbsnews.net/worldbiz/middle-east/oil-price-seen-surging-towards-100-after-us-attacks-iran-1649606",
+      "original_url": "https://www.tbsnews.net/worldbiz/middle-east/oil-price-seen-surging-towards-100-after-us-attacks-iran-1649606",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Economy",
+      "institution": "Global Oil Market",
+      "event_cluster_id": "evt_086700821d",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Oil Prices Poised to Near $100 as Iran Threatens Gulf Shipping",
+      "summary": "Following renewed US‑Israeli airstrikes, Iran’s Revolutionary Guard barred tankers from Gulf terminals, pushing Brent futures toward $100 per barrel amid fragile supply chains.",
+      "highlights": [
+        "Iran announced a ban on tankers docking at Gulf and Gulf of Oman terminals effective 5 pm Tehran time.",
+        "Brent futures rose 7.1% to $90.33 per barrel, with analysts expecting prices to reach $100.",
+        "Qatar suspended oil loading and Oman ordered vessels to leave, tightening regional supply."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-02T18:40:00+06:00",
+      "selected_at": "2027-01-03T02:42:32.262310+06:00",
+      "status": "published",
+      "message_id": 2167
+    },
+    "12_bangladeshis_killed_in_missile_strike_on_riyadh_factory": {
+      "event_id": "12_bangladeshis_killed_in_missile_strike_on_riyadh_factory",
+      "canonical_url": "tbsnews.net/bangladesh/12-bangladeshis-killed-missile-strike-riyadh-factory-1649876",
+      "original_url": "https://www.tbsnews.net/bangladesh/12-bangladeshis-killed-missile-strike-riyadh-factory-1649876",
+      "source": "The Business Standard",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Economy",
+      "institution": "Bangladeshi workers abroad",
+      "event_cluster_id": "evt_e40093fa1f",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Twelve Bangladeshis Killed in Missile Strike on Riyadh Steel Factory",
+      "summary": "A missile reportedly launched from Iran hit the Chinese‑invested Asaf Al‑Sina'ah steel plant in Riyadh, killing twelve Bangladeshi workers and injuring several others.",
+      "highlights": [
+        "The strike occurred at the Al‑Mashail industrial area under Al‑Manar Police Station.",
+        "Bangladesh Embassy is coordinating with Saudi authorities and the factory’s Chinese investors for information and assistance."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-03T01:10:00+06:00",
+      "selected_at": "2027-01-03T02:42:39.858174+06:00",
+      "status": "published",
+      "message_id": 2168
+    },
+    "ingredion_valuation_test": {
+      "event_id": "ingredion_valuation_test",
+      "canonical_url": "finance.yahoo.com/markets/stocks/articles/ingredion-ingr-faces-valuation-test-050916853.html",
+      "original_url": "https://finance.yahoo.com/markets/stocks/articles/ingredion-ingr-faces-valuation-test-050916853.html",
+      "source": "finance.yahoo.com",
+      "region": "International",
+      "topic": "Multinational Companies",
+      "institution": "Yahoo Finance",
+      "event_cluster_id": "evt_5703eb53fa",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Ingredion Valuation Tested Ahead of Tate & Lyle Merger",
+      "summary": "Ingredion shares slipped to $86.24 as analysts flag a 21% undervaluation, while the pending Tate & Lyle acquisition could boost revenue and margins.",
+      "highlights": [
+        "Fair value estimated at $108.83, implying a 21% discount",
+        "Targeted cost synergies of $130 million by 2030"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-02T11:09:16+06:00",
+      "selected_at": "2027-01-03T02:42:44.975687+06:00",
+      "status": "published",
+      "message_id": 2169
+    },
+    "ai_industry_hiring_trends": {
+      "event_id": "ai_industry_hiring_trends",
+      "canonical_url": "cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "original_url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "source": "CNBC",
+      "region": "International",
+      "topic": "Multinational Companies",
+      "institution": "CNBC",
+      "event_cluster_id": "evt_0866d2a75c",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Domain Experts Drive AI Hiring Surge Across Multinationals",
+      "summary": "Companies like Darcy, Wise and OpenAI are prioritizing industry veterans over engineers to guide AI tools, valuing judgment, empathy and sector insight.",
+      "highlights": [
+        "Darcy seeks event producers, not engineers, to train its AI event‑planning platform.",
+        "Wise’s chief people officer says AI shifts hiring focus to judgment and problem‑solving.",
+        "OpenAI and Anthropic list customer‑education roles that require no coding background."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2027-01-02T11:01:01+06:00",
+      "selected_at": "2027-01-03T02:42:50.503431+06:00",
+      "status": "published",
+      "message_id": 2170
     }
   },
   "event_clusters": {
@@ -183952,11 +183838,11 @@
       "topic": "Bangladesh Economy",
       "region": "Bangladesh",
       "sources": [
-        "today.thefinancialexpress.com.bd"
+        "The Financial Express"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683195+06:00",
+      "last_seen": "2027-01-03T02:38:20.459968+06:00",
       "headline": "$1.0t economy milestone faces formidable headwinds - The Financial Express"
     },
     "evt_37fbdf1de3": {
@@ -184112,7 +183998,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703738+06:00",
+      "last_seen": "2027-01-03T02:38:28.751595+06:00",
       "headline": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes"
     },
     "evt_4a8b1ed938": {
@@ -184124,7 +184010,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703735+06:00",
+      "last_seen": "2027-01-03T02:38:28.751524+06:00",
       "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
     },
     "evt_c8da07b663": {
@@ -184208,7 +184094,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683218+06:00",
+      "last_seen": "2027-01-03T02:38:20.459933+06:00",
       "headline": "The price of past borrowing is squeezing today's economy"
     },
     "evt_f28aca542a": {
@@ -184261,14 +184147,14 @@
     },
     "evt_112be76d35": {
       "event_id": "evt_112be76d35",
-      "topic": "Gold",
+      "topic": "Bangladesh Economy",
       "region": "Bangladesh",
       "sources": [
         "The Business Standard"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683231+06:00",
+      "last_seen": "2027-01-03T02:38:20.459948+06:00",
       "headline": "Gold bars worth Tk6.3 crore seized at Dhaka airport"
     },
     "evt_dce279e3a2": {
@@ -184280,7 +184166,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683273+06:00",
+      "last_seen": "2027-01-03T02:38:20.459930+06:00",
       "headline": "Terrorists, not law enforcers, used force in Gopalganj: Home minister"
     },
     "evt_83a1db2a18": {
@@ -184292,7 +184178,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683275+06:00",
+      "last_seen": "2027-01-03T02:38:20.459935+06:00",
       "headline": "Traffic normal on Padma Bridge, Dhaka-Bhanga Expressway; buses remain off roads in Gopalganj"
     },
     "evt_ed3a4723d9": {
@@ -184304,7 +184190,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683278+06:00",
+      "last_seen": "2027-01-03T02:38:20.459937+06:00",
       "headline": "It was the terrorists, not law enforcement, who used force in Gopalganj: home minister"
     },
     "evt_d7db8b8f65": {
@@ -184316,7 +184202,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683280+06:00",
+      "last_seen": "2027-01-03T02:38:20.459938+06:00",
       "headline": "Iulia Vantur gets 'Bhabhi' tag from fans after Salman Khan's New Year post"
     },
     "evt_7cd21653e7": {
@@ -184328,7 +184214,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683283+06:00",
+      "last_seen": "2027-01-03T02:38:20.459940+06:00",
       "headline": "Trump called Cuba a direct threat, but what does the evidence show? - The Business Standard"
     },
     "evt_ecde03f37f": {
@@ -184340,7 +184226,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683285+06:00",
+      "last_seen": "2027-01-03T02:38:20.459942+06:00",
       "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say"
     },
     "evt_a77f866f15": {
@@ -184352,7 +184238,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683288+06:00",
+      "last_seen": "2027-01-03T02:38:20.459944+06:00",
       "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices"
     },
     "evt_085e1ce759": {
@@ -184364,7 +184250,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683290+06:00",
+      "last_seen": "2027-01-03T02:38:20.459945+06:00",
       "headline": "Couple, son found dead in Brahmanbaria"
     },
     "evt_76c9d43acc": {
@@ -184376,7 +184262,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683292+06:00",
+      "last_seen": "2027-01-03T02:38:20.459947+06:00",
       "headline": "Iran's former nuclear negotiator killed in renewed US-Israeli strikes"
     },
     "evt_263091eb44": {
@@ -184388,7 +184274,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683294+06:00",
+      "last_seen": "2027-01-03T02:38:20.459952+06:00",
       "headline": "US attacks may have hit Iran's supreme leader Khamenei, Trump tells NYT - The Daily Star"
     },
     "evt_7000887e0d": {
@@ -184400,7 +184286,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683297+06:00",
+      "last_seen": "2027-01-03T02:38:20.459954+06:00",
       "headline": "Streets empty, shops shuttered as Gopalganj remains tense under Section 144 after deadly clashes; forces step up patrols"
     },
     "evt_76e91a86c5": {
@@ -184412,7 +184298,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683300+06:00",
+      "last_seen": "2027-01-03T02:38:20.459956+06:00",
       "headline": "Countries across Middle East report missile threats as Iran retaliates after US-Israeli attacks"
     },
     "evt_012e2e954f": {
@@ -184424,7 +184310,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683302+06:00",
+      "last_seen": "2027-01-03T02:38:20.459958+06:00",
       "headline": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports"
     },
     "evt_520f52f68e": {
@@ -184436,7 +184322,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683306+06:00",
+      "last_seen": "2027-01-03T02:38:20.459960+06:00",
       "headline": "Bhanga OC transferred 5 days after Awami League unrest in Faridpur"
     },
     "evt_0fbce572ed": {
@@ -184448,7 +184334,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683309+06:00",
+      "last_seen": "2027-01-03T02:38:20.459963+06:00",
       "headline": "'50-50, maybe 70-30' chance Khamenei, IRGC chief killed in US strikes: Trump"
     },
     "evt_2fff29af35": {
@@ -184460,7 +184346,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683311+06:00",
+      "last_seen": "2027-01-03T02:38:20.459964+06:00",
       "headline": "Trump's renewed Iran attack sets up clash with Democratic Congress"
     },
     "evt_44836c6be1": {
@@ -184472,7 +184358,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683314+06:00",
+      "last_seen": "2027-01-03T02:38:20.459966+06:00",
       "headline": "Israeli strikes kill 18 in Gaza, marking a deadly start to the New Year"
     },
     "evt_39ef9ef785": {
@@ -184501,26 +184387,26 @@
     },
     "evt_a884e6de99": {
       "event_id": "evt_a884e6de99",
-      "topic": "Oil",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Reuters"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703687+06:00",
+      "last_seen": "2027-01-03T02:38:28.751558+06:00",
       "headline": "Renewed attacks on Iran put fresh upward pressure on oil prices - Reuters"
     },
     "evt_472b07b9fc": {
       "event_id": "evt_472b07b9fc",
-      "topic": "Global Forex",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "tw.stock.yahoo.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703789+06:00",
+      "last_seen": "2027-01-03T02:38:28.751586+06:00",
       "headline": "通膨升溫推升升息預期 美元指數衝上21個月新高"
     },
     "evt_210ee90959": {
@@ -184573,62 +184459,62 @@
     },
     "evt_01cec0d6ca": {
       "event_id": "evt_01cec0d6ca",
-      "topic": "Economic Reports",
+      "topic": "Global Markets",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703756+06:00",
+      "last_seen": "2027-01-03T02:38:28.751517+06:00",
       "headline": "The wall of worries ahead for markets in 2027 - Financial Times"
     },
     "evt_c716d837ad": {
       "event_id": "evt_c716d837ad",
-      "topic": "Global Economy",
+      "topic": "Commodities",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703764+06:00",
+      "last_seen": "2027-01-03T02:38:28.751519+06:00",
       "headline": "Trump’s $12bn critical minerals scheme struggles to land import deals"
     },
     "evt_c34590737e": {
       "event_id": "evt_c34590737e",
-      "topic": "Economic Crisis",
+      "topic": "Economic Reports",
       "region": "International",
       "sources": [
         "Reuters"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703703+06:00",
+      "last_seen": "2027-01-03T02:38:28.751521+06:00",
       "headline": "North Korean economy supported by Russia and China ties, but gains are uneven - Reuters"
     },
     "evt_2e46ebc59b": {
       "event_id": "evt_2e46ebc59b",
-      "topic": "Commodities",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "MarketWatch"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703786+06:00",
+      "last_seen": "2027-01-03T02:38:28.751585+06:00",
       "headline": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran - MarketWatch"
     },
     "evt_417b3e5c39": {
       "event_id": "evt_417b3e5c39",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "finance.yahoo.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703724+06:00",
+      "last_seen": "2027-01-03T02:38:28.751588+06:00",
       "headline": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption"
     },
     "evt_fd08c42e6c": {
@@ -184640,31 +184526,31 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703815+06:00",
+      "last_seen": "2027-01-03T02:38:28.751589+06:00",
       "headline": "Top Stock Market Highlights of the Week: Retail Investors, Seatrium, and SIIC Environment - Yahoo News Singapore"
     },
     "evt_ebcd8f7b91": {
       "event_id": "evt_ebcd8f7b91",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703728+06:00",
+      "last_seen": "2027-01-03T02:38:28.751591+06:00",
       "headline": "US and Israel launch strikes on Iran as Middle East war reignites"
     },
     "evt_64e0cfdcb9": {
       "event_id": "evt_64e0cfdcb9",
-      "topic": "Global Interest Rates",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "tw.stock.yahoo.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703791+06:00",
+      "last_seen": "2027-01-03T02:38:28.751593+06:00",
       "headline": "聯準會會議紀錄放鷹 官員多預期2027年將持續升息"
     },
     "evt_4474bfcfd7": {
@@ -184717,38 +184603,38 @@
     },
     "evt_25288457c5": {
       "event_id": "evt_25288457c5",
-      "topic": "Sanctions",
+      "topic": "Oil",
       "region": "International",
       "sources": [
         "Reuters"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703719+06:00",
+      "last_seen": "2027-01-03T02:38:28.751483+06:00",
       "headline": "US, Israel strike Iran in major escalation of 10-month-old war - Reuters"
     },
     "evt_da0d197c77": {
       "event_id": "evt_da0d197c77",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "CNBC"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703722+06:00",
+      "last_seen": "2027-01-03T02:38:28.751556+06:00",
       "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates"
     },
     "evt_5b7d51637c": {
       "event_id": "evt_5b7d51637c",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703744+06:00",
+      "last_seen": "2027-01-03T02:38:28.751561+06:00",
       "headline": "Trump gambles against battle-hardened Iran"
     },
     "evt_7379ee33aa": {
@@ -184760,7 +184646,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703759+06:00",
+      "last_seen": "2027-01-03T02:38:28.751563+06:00",
       "headline": "Why I’m not more optimistic about first-time buyers in 2027"
     },
     "evt_f665c5ecfc": {
@@ -184772,7 +184658,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703761+06:00",
+      "last_seen": "2027-01-03T02:38:28.751565+06:00",
       "headline": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding"
     },
     "evt_afb3abc299": {
@@ -184784,7 +184670,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703766+06:00",
+      "last_seen": "2027-01-03T02:38:28.751567+06:00",
       "headline": "Germans finally move away from cash payments"
     },
     "evt_372f3d0df8": {
@@ -184796,7 +184682,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703770+06:00",
+      "last_seen": "2027-01-03T02:38:28.751570+06:00",
       "headline": "Brands and political groups turn to AI to predict consumer sentiment"
     },
     "evt_85dde57086": {
@@ -184808,7 +184694,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703772+06:00",
+      "last_seen": "2027-01-03T02:38:28.751571+06:00",
       "headline": "Gen Z at 30: the new economics of growing up"
     },
     "evt_23f153e8f8": {
@@ -184820,7 +184706,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703774+06:00",
+      "last_seen": "2027-01-03T02:38:28.751573+06:00",
       "headline": "Abu Dhabi’s multibillion-dollar arts strategy overshadowed by war"
     },
     "evt_f310d6c8fd": {
@@ -184832,19 +184718,19 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703776+06:00",
+      "last_seen": "2027-01-03T02:38:28.751575+06:00",
       "headline": "Penguin Random House owner targets AI earnings boost"
     },
     "evt_bb54af312e": {
       "event_id": "evt_bb54af312e",
-      "topic": "Multinational Companies",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703779+06:00",
+      "last_seen": "2027-01-03T02:38:28.751577+06:00",
       "headline": "Western brands confront new reality in China"
     },
     "evt_129259187b": {
@@ -184856,31 +184742,31 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703782+06:00",
+      "last_seen": "2027-01-03T02:38:28.751578+06:00",
       "headline": "Brussels set to shake up EU copyright laws for the age of AI"
     },
     "evt_2fd871ce80": {
       "event_id": "evt_2fd871ce80",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703742+06:00",
+      "last_seen": "2027-01-03T02:38:28.751580+06:00",
       "headline": "Trump pins legacy on revival of Iran war"
     },
     "evt_7d1f6f8ad9": {
       "event_id": "evt_7d1f6f8ad9",
-      "topic": "Commodities",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "sa.investing.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703784+06:00",
+      "last_seen": "2027-01-03T02:38:28.751581+06:00",
       "headline": "ضربات على إيران تشعل النفط بالعقود الدائمة: برنت قرب 95 دولاراً والذهب يتراجع بواسطة Investing.com"
     },
     "evt_6d92c66c56": {
@@ -184892,7 +184778,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703812+06:00",
+      "last_seen": "2027-01-03T02:38:28.751583+06:00",
       "headline": "Congress vs Trump"
     },
     "evt_f5bd68156b": {
@@ -185000,7 +184886,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683228+06:00",
+      "last_seen": "2027-01-03T02:38:20.459913+06:00",
       "headline": "Biman turns back Dammam flight near UAE airspace, cancels Dhaka-Kuwait service"
     },
     "evt_e2a0502e7e": {
@@ -185012,7 +184898,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683237+06:00",
+      "last_seen": "2027-01-03T02:38:20.459900+06:00",
       "headline": "Govt will fail unless it establishes political control in Gopalganj: Nahid Islam"
     },
     "evt_5d4c43cdaf": {
@@ -185024,7 +184910,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683239+06:00",
+      "last_seen": "2027-01-03T02:38:20.459903+06:00",
       "headline": "Conspiracy hatched in Petrapole, Bangladesh thwarted it in Benapole: Swapon"
     },
     "evt_0714e8c77b": {
@@ -185036,7 +184922,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683241+06:00",
+      "last_seen": "2027-01-03T02:38:20.459905+06:00",
       "headline": "Gunmen open fire at Lazz Pharma's Khulna outlet"
     },
     "evt_67714693b0": {
@@ -185048,7 +184934,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683243+06:00",
+      "last_seen": "2027-01-03T02:38:20.459907+06:00",
       "headline": "Dhaka issues urgent safety advisory for Bangladeshis in Middle East"
     },
     "evt_94aa4ca4d5": {
@@ -185060,7 +184946,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683246+06:00",
+      "last_seen": "2027-01-03T02:38:20.459909+06:00",
       "headline": "Stay alert to protect peace and stability, Khosru urges BNP leaders"
     },
     "evt_8376ce15b5": {
@@ -185072,7 +184958,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683248+06:00",
+      "last_seen": "2027-01-03T02:38:20.459910+06:00",
       "headline": "Former minister Mostafa Jamal Haider dies at 84"
     },
     "evt_ac8b2ebf77": {
@@ -185084,7 +184970,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683250+06:00",
+      "last_seen": "2027-01-03T02:38:20.459912+06:00",
       "headline": "Israeli sources claim Mojtaba Khamenei, IRGC chief killed; Vahidi says both alive"
     },
     "evt_110128d234": {
@@ -185096,7 +184982,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683253+06:00",
+      "last_seen": "2027-01-03T02:38:20.459916+06:00",
       "headline": "UK-based expatriate sent to 2-day remand over alleged Hizb ut-Tahrir links"
     },
     "evt_ee969b484b": {
@@ -185108,7 +184994,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683255+06:00",
+      "last_seen": "2027-01-03T02:38:20.459918+06:00",
       "headline": "3 Egyptian nationals killed, 3 injured in Iranian attacks on Kuwait"
     },
     "evt_8254c6d311": {
@@ -185120,7 +185006,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683258+06:00",
+      "last_seen": "2027-01-03T02:38:20.459920+06:00",
       "headline": "Sedition complaint filed against Sajeeb Wazed Joy over NDTV interview"
     },
     "evt_203580f88b": {
@@ -185132,7 +185018,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683259+06:00",
+      "last_seen": "2027-01-03T02:38:20.459921+06:00",
       "headline": "Awami League is of the India, by the India and for the India: Speaker"
     },
     "evt_057718142f": {
@@ -185144,7 +185030,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683262+06:00",
+      "last_seen": "2027-01-03T02:38:20.459922+06:00",
       "headline": "Oli Ahmad warns PM of greater danger, urges him to form national govt"
     },
     "evt_086700821d": {
@@ -185156,7 +185042,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683264+06:00",
+      "last_seen": "2027-01-03T02:38:20.459874+06:00",
       "headline": "Oil price seen surging towards $100 after US attacks on Iran"
     },
     "evt_cd51fe0c53": {
@@ -185168,7 +185054,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683266+06:00",
+      "last_seen": "2027-01-03T02:38:20.459924+06:00",
       "headline": "At least 97 killed in US-Israeli strikes on Iran as Tehran retaliates across region"
     },
     "evt_5e2cc7efbb": {
@@ -185180,7 +185066,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683268+06:00",
+      "last_seen": "2027-01-03T02:38:20.459927+06:00",
       "headline": "EC suspends election activities in 29 Gopalganj union parishads amid violence"
     },
     "evt_ff8d9c5dfb": {
@@ -185192,7 +185078,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683270+06:00",
+      "last_seen": "2027-01-03T02:38:20.459929+06:00",
       "headline": "Own up to failure and step down: Jamaat ameer to home minister"
     },
     "evt_e2b688d9b2": {
@@ -185204,7 +185090,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:03.683316+06:00",
+      "last_seen": "2027-01-03T02:38:20.459967+06:00",
       "headline": "Trump's renewed Iran attack sets up clash with Democratic Congress - The Daily Star"
     },
     "evt_f6e1126ced": {
@@ -185216,7 +185102,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703681+06:00",
+      "last_seen": "2027-01-03T02:38:28.751503+06:00",
       "headline": "美債殖利率創25年新高 強勢美元加劇全球通膨壓力"
     },
     "evt_6b8d4fc806": {
@@ -185240,7 +185126,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703690+06:00",
+      "last_seen": "2027-01-03T02:38:28.751506+06:00",
       "headline": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts - Bloomberg"
     },
     "evt_95da743145": {
@@ -185252,7 +185138,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703692+06:00",
+      "last_seen": "2027-01-03T02:38:28.751512+06:00",
       "headline": "Tesla posts record sales but fails to reclaim EV crown from BYD"
     },
     "evt_b1f5c20aa0": {
@@ -185264,7 +185150,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703695+06:00",
+      "last_seen": "2027-01-03T02:38:28.751496+06:00",
       "headline": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026"
     },
     "evt_b67dce36a3": {
@@ -185288,7 +185174,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703698+06:00",
+      "last_seen": "2027-01-03T02:38:28.751499+06:00",
       "headline": "Berkshire beats S&P 500 in 2026 by biggest margin in four years"
     },
     "evt_4ee38ed775": {
@@ -185312,19 +185198,19 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703708+06:00",
+      "last_seen": "2027-01-03T02:38:28.751508+06:00",
       "headline": "QatarEnergy Suspends Port Operations After Iranian Threat - Bloomberg"
     },
     "evt_f651f13c54": {
       "event_id": "evt_f651f13c54",
-      "topic": "Oil",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703711+06:00",
+      "last_seen": "2027-01-03T02:38:28.751549+06:00",
       "headline": "Trump’s Iran strikes deepen rift with western allies"
     },
     "evt_c7eb012abc": {
@@ -185336,55 +185222,55 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703713+06:00",
+      "last_seen": "2027-01-03T02:38:28.751509+06:00",
       "headline": "Attacks severely disrupt Gulf air travel"
     },
     "evt_80543fb2dd": {
       "event_id": "evt_80543fb2dd",
-      "topic": "Shipping",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "CNBC"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703715+06:00",
+      "last_seen": "2027-01-03T02:38:28.751553+06:00",
       "headline": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes"
     },
     "evt_3c5af02fa8": {
       "event_id": "evt_3c5af02fa8",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Reuters"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703717+06:00",
+      "last_seen": "2027-01-03T02:38:28.751555+06:00",
       "headline": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy | Reuters"
     },
     "evt_4515e15df2": {
       "event_id": "evt_4515e15df2",
-      "topic": "Sanctions",
+      "topic": "Oil",
       "region": "International",
       "sources": [
         "Reuters"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703731+06:00",
+      "last_seen": "2027-01-03T02:38:28.751522+06:00",
       "headline": "Trump restarts Iran war with massive strikes, says leader may have been killed | Reuters"
     },
     "evt_e0199cf0d7": {
       "event_id": "evt_e0199cf0d7",
-      "topic": "Sanctions",
+      "topic": "Global Economy",
       "region": "International",
       "sources": [
         "Financial Times"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703747+06:00",
+      "last_seen": "2027-01-03T02:38:28.751543+06:00",
       "headline": "Trump says renewed US-Israeli assault on Iran ‘dwarfed’ strikes that began war"
     },
     "evt_1799778ef3": {
@@ -185396,7 +185282,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703748+06:00",
+      "last_seen": "2027-01-03T02:38:28.751546+06:00",
       "headline": "What is the ‘Mother of all bombs’?"
     },
     "evt_e2d9b85c89": {
@@ -185408,7 +185294,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703750+06:00",
+      "last_seen": "2027-01-03T02:38:28.751551+06:00",
       "headline": "Every Car of the Year Winner Since 2000 - Visual Capitalist"
     },
     "evt_5703eb53fa": {
@@ -185420,19 +185306,19 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703752+06:00",
+      "last_seen": "2027-01-03T02:38:28.751513+06:00",
       "headline": "Ingredion (INGR) Faces A Valuation Test As Tate And Lyle Deal Shapes The Story"
     },
     "evt_0866d2a75c": {
       "event_id": "evt_0866d2a75c",
-      "topic": "Global Economy",
+      "topic": "Multinational Companies",
       "region": "International",
       "sources": [
         "CNBC"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703754+06:00",
+      "last_seen": "2027-01-03T02:38:28.751515+06:00",
       "headline": "Domain experts: How industry experience can help you land your dream AI job"
     },
     "evt_505ece4749": {
@@ -185461,23 +185347,354 @@
     },
     "evt_247a61495d": {
       "event_id": "evt_247a61495d",
-      "topic": "Global Economy",
+      "topic": "Multinational Companies",
       "region": "International",
       "sources": [
         "finance.yahoo.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-02T21:15:11.703810+06:00",
+      "last_seen": "2027-01-03T02:38:28.751501+06:00",
       "headline": "China vows countermeasures over US car ban as Chinese exports surge"
+    },
+    "evt_cb4ac4dca5": {
+      "event_id": "evt_cb4ac4dca5",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459865+06:00",
+      "headline": "Middle East crisis disrupts six Dhaka flights, affects 1,586 passengers"
+    },
+    "evt_73557017a7": {
+      "event_id": "evt_73557017a7",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459878+06:00",
+      "headline": "BSEC launches probe into Far Chemical's operations, assets and merger"
+    },
+    "evt_e40093fa1f": {
+      "event_id": "evt_e40093fa1f",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459880+06:00",
+      "headline": "12 Bangladeshis killed in missile strike on Riyadh factory"
+    },
+    "evt_b28e4e3431": {
+      "event_id": "evt_b28e4e3431",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459882+06:00",
+      "headline": "Shinepukur Ceramics posts 16.36% profit growth in Q1"
+    },
+    "evt_431edc39bb": {
+      "event_id": "evt_431edc39bb",
+      "topic": "Share Market",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459883+06:00",
+      "headline": "Political easing lifts DSEX 118 points in final trading week of 2026"
+    },
+    "evt_75a174d836": {
+      "event_id": "evt_75a174d836",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459885+06:00",
+      "headline": "Middle East conflict could complicate Bangladesh's economic recovery: RAPID chairman"
+    },
+    "evt_07a794c095": {
+      "event_id": "evt_07a794c095",
+      "topic": "Share Market",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459886+06:00",
+      "headline": "Who really benefits from Bangladesh's IPO pricing? Will the new IPO rules fix the problem?"
+    },
+    "evt_1c74c80e70": {
+      "event_id": "evt_1c74c80e70",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459887+06:00",
+      "headline": "60 tonnes of explosives from India arrive at Benapole Port"
+    },
+    "evt_909648ae11": {
+      "event_id": "evt_909648ae11",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459889+06:00",
+      "headline": "Biman cancels Dhaka-Dammam-Dhaka flights for 3 January"
+    },
+    "evt_05740042a0": {
+      "event_id": "evt_05740042a0",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459890+06:00",
+      "headline": "Murder case filed after schoolteacher, wife and son found dead in Brahmanbaria"
+    },
+    "evt_822ff436ea": {
+      "event_id": "evt_822ff436ea",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459892+06:00",
+      "headline": "25 arrested over attack, vandalism at Fatikchhari Police Station"
+    },
+    "evt_65d0a94388": {
+      "event_id": "evt_65d0a94388",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459893+06:00",
+      "headline": "UK says it neither joined nor supports US-Israeli strikes on Iran: Report"
+    },
+    "evt_2f60621555": {
+      "event_id": "evt_2f60621555",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459895+06:00",
+      "headline": "No controversial elections like past ones to be held again: State minister"
+    },
+    "evt_45892aebc7": {
+      "event_id": "evt_45892aebc7",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459896+06:00",
+      "headline": "Sheikh Hasina's uncle Lipu, son placed on 6-day remand in anti-terrorism case"
+    },
+    "evt_df00ea5de5": {
+      "event_id": "evt_df00ea5de5",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459898+06:00",
+      "headline": "30 more arrested in joint operations across 10 districts"
+    },
+    "evt_7abac275a1": {
+      "event_id": "evt_7abac275a1",
+      "topic": "Bangladesh Economy",
+      "region": "Bangladesh",
+      "sources": [
+        "The Business Standard"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:20.459899+06:00",
+      "headline": "Fascist robbers must not be allowed into the country again: PM"
+    },
+    "evt_1f69e4e84e": {
+      "event_id": "evt_1f69e4e84e",
+      "topic": "Oil",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751493+06:00",
+      "headline": "Oil prices poised to rise to $100 a barrel, say analysts"
+    },
+    "evt_efb86b503d": {
+      "event_id": "evt_efb86b503d",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751527+06:00",
+      "headline": "Trump lashes out at Tehran — and Democrats — as he reignites Middle East war"
+    },
+    "evt_81ba55805c": {
+      "event_id": "evt_81ba55805c",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751528+06:00",
+      "headline": "Iran military briefing: what has been targeted so far?"
+    },
+    "evt_ece2907983": {
+      "event_id": "evt_ece2907983",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "CNBC"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751530+06:00",
+      "headline": "What I misjudged about the stock market heading into 2027"
+    },
+    "evt_87eba79900": {
+      "event_id": "evt_87eba79900",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751531+06:00",
+      "headline": "Iran’s elusive supreme leader becomes a target"
+    },
+    "evt_adfb059080": {
+      "event_id": "evt_adfb059080",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751533+06:00",
+      "headline": "Trump is doubling down on a poor Iran bet"
+    },
+    "evt_7b6a15fc81": {
+      "event_id": "evt_7b6a15fc81",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "CNBC"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751535+06:00",
+      "headline": "Iran's Supreme Leader Mojtaba Khamenei killed in U.S.-Israeli strike, Trump announces"
+    },
+    "evt_84d44d6896": {
+      "event_id": "evt_84d44d6896",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751537+06:00",
+      "headline": "Why Eisenkot took Israel back to war with Iran"
+    },
+    "evt_86ab2c9fbd": {
+      "event_id": "evt_86ab2c9fbd",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "CNBC"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751539+06:00",
+      "headline": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul"
+    },
+    "evt_d2333c1d50": {
+      "event_id": "evt_d2333c1d50",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "CNBC"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751540+06:00",
+      "headline": "I hosted more than 30 times during my first full year as a homeowner—what it taught me about the connections people crave"
+    },
+    "evt_77fd3a69ef": {
+      "event_id": "evt_77fd3a69ef",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "Financial Times"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751541+06:00",
+      "headline": "Tehran residents brace for prolonged conflict"
+    },
+    "evt_c1ff7ac540": {
+      "event_id": "evt_c1ff7ac540",
+      "topic": "Global Economy",
+      "region": "International",
+      "sources": [
+        "CNBC"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-03T02:38:28.751544+06:00",
+      "headline": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist"
     }
   },
   "posted_event_ids": [
-    "evt_bc4b9e1445",
-    "evt_333aca3998",
-    "evt_6d9a3b51d0",
-    "evt_d3cddf219b",
-    "evt_12cbcdcb35",
     "evt_f85f70b04a",
     "evt_08b952b88a",
     "evt_f425952c87",
@@ -185972,15 +186189,14 @@
     "evt_40265f21e4",
     "evt_6b8d4fc806",
     "evt_b67dce36a3",
-    "evt_4ee38ed775"
+    "evt_4ee38ed775",
+    "evt_cb4ac4dca5",
+    "evt_086700821d",
+    "evt_e40093fa1f",
+    "evt_5703eb53fa",
+    "evt_0866d2a75c"
   ],
   "recent_titles": [
-    "nvidia volatility sparks surge and plunge in single stock leveraged etfs",
-    "bangladesh garment strike halts production at 481 factories over wage dispute",
-    "global fashion brands divert 254 million from bangladesh to india amid labour unrest",
-    "byd surpasses 3 000 ev sales as bangladesh market accelerates",
-    "china s factory profits surge on ai boom while consumer sectors falter",
-    "garment work orders shift abroad amid bangladesh rmg protests",
     "bangladesh bank launches barta a swift alternative saving 7 million annually",
     "finance minister flags nbr issues as bangladesh launches real time trade platform",
     "chinese chip stocks surge 14 as beijing boosts state backed market support",
@@ -186380,14 +186596,19 @@
     "bangladesh pushes freelancing training to combat joblessness minister says",
     "oil prices poised to top 100 amid new u s iran strikes",
     "tesla sets record with 506 000 vehicles produced in q4 2026",
-    "goldman sachs forecasts strong business investment and cooling inflation in 2027"
+    "goldman sachs forecasts strong business investment and cooling inflation in 2027",
+    "middle east security crisis disrupts six dhaka flights affects 1 586 passengers",
+    "oil prices poised to near 100 as iran threatens gulf shipping",
+    "twelve bangladeshis killed in missile strike on riyadh steel factory",
+    "ingredion valuation tested ahead of tate lyle merger",
+    "domain experts drive ai hiring surge across multinationals"
   ],
   "category_coverage": {
     "Energy": "2027-01-02T13:48:05.054108+06:00",
     "Government Budget": "2026-12-31T13:54:05.745430+06:00",
     "Global Economy": "2027-01-01T22:38:55.778056+06:00",
     "Trade": "2027-01-01T04:39:06.220287+06:00",
-    "Multinational Companies": "2027-01-02T21:20:33.100354+06:00",
+    "Multinational Companies": "2027-01-03T02:42:50.503443+06:00",
     "Banking": "2026-12-31T22:18:11.793215+06:00",
     "Share Market": "2026-12-29T14:05:50.901331+06:00",
     "Global Inflation": "2026-12-24T13:20:34.007151+06:00",
@@ -186396,7 +186617,7 @@
     "Export and Import": "2027-01-02T21:20:07.419909+06:00",
     "Economic Projects": "2026-12-20T18:03:03.061805+06:00",
     "Gold": "2026-12-19T19:06:32.662828+06:00",
-    "Bangladesh Economy": "2027-01-02T04:52:59.877188+06:00",
+    "Bangladesh Economy": "2027-01-03T02:42:39.858185+06:00",
     "Global Interest Rates": "2026-12-18T19:59:19.385559+06:00",
     "FDI": "2027-01-02T13:48:19.113063+06:00",
     "BSEC": "2026-12-20T00:14:32.306787+06:00",
